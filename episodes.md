@@ -28,3 +28,6 @@
 
 # Later, only when a famous name carries the story
 Ferenc Puskás; Eusébio; Gerd Müller; Alfredo Di Stéfano; Lefter Küçükandonyadis; Tofiq Bəhramov; Bert Trautmann; Socrates; Roger Milla; Antonin Panenka
+
+## Viewer suggestions
+Names that viewers asked for in comments. Ideas only: each must still fit the topic rule and pass the fact check.
