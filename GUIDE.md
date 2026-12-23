@@ -8,6 +8,7 @@ Look: the four inks in kit.py (green, cream, amber, leather brown), League Gothi
 
 ## Steps
 1. Read `episodes.md`. Take the first name in "Next" that is not in "Done" (or a stronger one, if the numbers of earlier Shorts point to it).
+   On Sundays (Asia/Baku) take the first name not in "Done" from the list "Sundays: legends of Turkish football" instead.
    The user's rule (2026-12-24): FAMOUS retired players whom an ordinary viewer in Türkiye or Azerbaijan knows by name. Tell their LIFE, not statistics: childhood, poverty, a loss, a fall, a comeback, one decision that changed everything. If a lesser-known player must be used, a name everybody knows has to be in the title and in the first line.
    The famous name or the question about him is spoken and shown in the first 2 seconds, and stands in the title.
 2. Research on the web. Every fact in the narration or on screen needs two good sources (FIFA, UEFA, federations, clubs, major news). Leave out anything disputed, private or defamatory. No invented quotes. Avoid suicide and graphic death.
@@ -35,3 +36,7 @@ Look: the four inks in kit.py (green, cream, amber, leather brown), League Gothi
 ## Traps
 - kit's W and H come from KIT_W/KIT_H, which must be set before importing kit (short.py's first line does it).
 - A crash inside render_short.py can hang; run it under `timeout 500`, and `python3 scan.py`-style test every frame if one fails.
+
+## The user's standing wishes (2026-12-24)
+- Everything stays free. No paid plan, no card, no trial that turns into a payment. If a free service stops, publish nothing through a paid one: tell the user and look for another free way.
+- The user is tired of having to ask for ideas. When the numbers or the comments show something, close the daily message with ONE concrete suggestion and its reason, so that the user can agree or object. Nothing worth saying: no suggestion. Don't change the plan before the user agrees.

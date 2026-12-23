@@ -17,17 +17,24 @@
 10. David Beckham: from most hated man in 1998 to the goal against Greece
 11. Garrincha: the bent legs
 12. Lev Yaşin: the Black Spider
-13. Gheorghe Hagi
-14. Paolo Maldini and his father
-15. Thierry Henry
-16. Roberto Carlos: the free kick of 1997
-17. Kaká: the swimming pool accident
-18. Metin Oktay
-19. Alex de Souza
-20. George Best
+13. Paolo Maldini and his father
+14. Thierry Henry
+15. Roberto Carlos: the free kick of 1997
+16. Kaká: the swimming pool accident
+17. George Best
+
+# Sundays: legends of Turkish football (user's wish, 2026-12-24)
+Every Sunday's Short comes from this list, in this order; the other six days follow "Next". First one: 27 December 2026.
+Notes are only angles, check every fact. Move between clubs, so that the channel is not taken for the fan page of one club. Never mock a rival club. Leave out names whose story leads into a political dispute, court cases or state matters.
+1. Metin Oktay (Galatasaray): the goal said to have torn the net
+2. Alex de Souza (Fenerbahçe): the Brazilian whose fans put up a statue
+3. Rüştü Reçber (national team): the goalkeeper of 2002
+4. Lefter Küçükandonyadis (Fenerbahçe): the fisherman's son from Büyükada
+5. Gheorghe Hagi (Galatasaray)
+6. A Beşiktaş legend, then a Trabzonspor legend: choose the best known with a well-documented life story
 
 # Later, only when a famous name carries the story
-Ferenc Puskás; Eusébio; Gerd Müller; Alfredo Di Stéfano; Lefter Küçükandonyadis; Tofiq Bəhramov; Bert Trautmann; Socrates; Roger Milla; Antonin Panenka
+Ferenc Puskás; Eusébio; Gerd Müller; Alfredo Di Stéfano; Tofiq Bəhramov; Bert Trautmann; Socrates; Roger Milla; Antonin Panenka
 
 ## Viewer suggestions
 Names that viewers asked for in comments. Ideas only: each must still fit the topic rule and pass the fact check.
