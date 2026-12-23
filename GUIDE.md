@@ -7,7 +7,9 @@ Look: the four inks in kit.py (green, cream, amber, leather brown), League Gothi
 `bash setup.sh` (about 850 MB of downloads, a few minutes). `python3 short.py 1,5,12` must then write stills.png.
 
 ## Steps
-1. Read `episodes.md`. Pick a player or story that is not in the "Done" list.
+1. Read `episodes.md`. Take the first name in "Next" that is not in "Done" (or a stronger one, if the numbers of earlier Shorts point to it).
+   The user's rule (2026-12-24): FAMOUS retired players whom an ordinary viewer in Türkiye or Azerbaijan knows by name. Tell their LIFE, not statistics: childhood, poverty, a loss, a fall, a comeback, one decision that changed everything. If a lesser-known player must be used, a name everybody knows has to be in the title and in the first line.
+   The famous name or the question about him is spoken and shown in the first 2 seconds, and stands in the title.
 2. Research on the web. Every fact in the narration or on screen needs two good sources (FIFA, UEFA, federations, clubs, major news). Leave out anything disputed, private or defamatory. No invented quotes. Avoid suicide and graphic death.
 3. Write 9-14 short spoken lines: a hook in the first 2 seconds, a turn, a payoff line. Past tense, simple Turkish.
 4. `mkdir -p sNNN/vo`; write `sNNN/script.json` like `ep1s/script.json`: id, shown text, spoken text (or null). In the spoken text write numbers as words and foreign names as a Turk would read them (Just Fontaine -> Jüst Fonten). Keep the voice settings.
