@@ -1,0 +1,76 @@
+{
+ "slug": "001-odunc-krampon",
+ "title": "Ödünç Krampon",
+ "voice": {
+  "sid": 9,
+  "speed": 1.1,
+  "steps": 16
+ },
+ "lines": [
+  [
+   "a1",
+   "Bir Dünya Kupası'nda tam on üç gol attı.",
+   null
+  ],
+  [
+   "a2",
+   "Bu rekor hâlâ kırılamadı.",
+   null
+  ],
+  [
+   "a3",
+   "Üstelik ayağındaki kramponlar, onun bile değildi.",
+   null
+  ],
+  [
+   "s1",
+   "Turnuvadan önce, antrenmanda kramponları parçalandı.",
+   null
+  ],
+  [
+   "c4",
+   "Yardımına, takımın yedeklerinden Stéphane Bruey yetişti. Ayak numaraları aynıydı.",
+   "Yardımına, takımın yedeklerinden Stefan Brüe yetişti. Ayak numaraları aynıydı."
+  ],
+  [
+   "c5",
+   "Bruey, kendi kramponlarını ona ödünç verdi.",
+   "Brüe, kendi kramponlarını ona ödünç verdi."
+  ],
+  [
+   "d7",
+   "Beş maçta dokuz gol.",
+   null
+  ],
+  [
+   "e2",
+   "Rekor, Macar Sándor Kocsis'e aitti: on bir gol.",
+   "Rekor, Macar Şandor Koçiş'e aitti. On bir gol."
+  ],
+  [
+   "e3",
+   "Kırmak için üç gol gerekiyordu. Fontaine dört tane attı.",
+   "Kırmak için üç gol gerekiyordu. Fonten, dört tane attı."
+  ],
+  [
+   "n",
+   "On. On bir. On iki. On üç!",
+   "On! On bir! On iki! On üç!"
+  ],
+  [
+   "i2",
+   "Ödünç aldığı kramponları sahibine geri vermişti.",
+   null
+  ],
+  [
+   "i3",
+   "Rekoru ise, hâlâ kimseye vermedi.",
+   null
+  ],
+  [
+   "s2",
+   "Hikâyenin tamamı, Tozlu Krampon'da.",
+   null
+  ]
+ ]
+}

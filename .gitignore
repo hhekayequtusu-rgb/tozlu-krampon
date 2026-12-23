@@ -1,0 +1,9 @@
+tts/
+sf/
+npm/
+fonts/
+__pycache__/
+*.wav
+*.mp4
+*.png
+*.jpg

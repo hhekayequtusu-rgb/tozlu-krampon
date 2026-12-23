@@ -1,0 +1,31 @@
+# Tozlu Krampon: how to make a daily Short
+
+Channel: true stories of old footballers. Turkish narration, always voiced. Vertical 1080x1920, 30 fps, 30-55 s.
+Look: the four inks in kit.py (green, cream, amber, leather brown), League Gothic + Jost, paper texture. Never other colours or fonts.
+
+## Set up
+`bash setup.sh` (about 850 MB of downloads, a few minutes). `python3 short.py 1,5,12` must then write stills.png.
+
+## Steps
+1. Read `episodes.md`. Pick a player or story that is not in the "Done" list.
+2. Research on the web. Every fact in the narration or on screen needs two good sources (FIFA, UEFA, federations, clubs, major news). Leave out anything disputed, private or defamatory. No invented quotes. Avoid suicide and graphic death.
+3. Write 9-14 short spoken lines: a hook in the first 2 seconds, a turn, a payoff line. Past tense, simple Turkish.
+4. `mkdir -p sNNN/vo`; write `sNNN/script.json` like `ep1s/script.json`: id, shown text, spoken text (or null). In the spoken text write numbers as words and foreign names as a Turk would read them (Just Fontaine -> Jüst Fonten). Keep the voice settings.
+5. `python3 tts.py sNNN` keeps the best of several takes. Re-record any line whose cer is over 0.1: `python3 tts.py sNNN id 8`.
+6. Copy `short.py` to `sNNN.py`, set EP to 'sNNN', give every line a gap in GAP, and DRAW NEW SCENES for this story, 7-10 of them, a visible change every 2-4 s. YouTube does not monetise videos that look made from one template, so new pictures, layouts and openings each time; reuse the drawing parts (boot, ball, shirt, net, lace, plate, tag, stamp, rays, Map, fig in film.py), not the scenes. Cue pictures to words with WD(line, word). Fill SFX with sfx().
+   - Never draw a real face, club crest, federation or sponsor logo, or use photos or match footage. Players are shown from behind or by shirt number.
+   - Keep text between y 200 and y 1620 and x 60 and x 1020.
+7. `python3 sNNN.py 0.5,3,6,...` writes stills.png: look at it and fix overlaps, cut words and wrong letters (İ ı ğ ş ç).
+8. Write a new score() for the story in `sNNN_audio.py` (start from short_audio.py; a new melody and mood, notes on the 0.3 s grid), then `SHORT=sNNN python3 sNNN_audio.py`.
+9. `mkdir -p sNNN/v; SHORT=sNNN python3 render_short.py sNNN/v/short.mp4`
+10. Check: ffprobe (1080x1920, under 60 s, has audio), a contact sheet, and `python3 check_voice.py mono48k.wav sNNN/timeline.json` (mean CER under 0.05).
+11. Fix the facts, sound or picture before publishing. If it can't be made right, publish nothing and say so.
+
+## Publishing
+- Copy the mp4 to `videolar/NNN-slug-shorts.mp4` on the branch `videolar`, commit, push. Keep only the five newest mp4 files there. The file is then at https://hhekayequtusu-rgb.github.io/tozlu-krampon/videolar/NNN-slug-shorts.mp4 after the Pages build ends (check with the Actions runs of that commit).
+- Title: at most 70 characters, a true hook, ends with #shorts. Description: 1-2 sentences, sources, then the line "Metin, ses, müzik ve çizimler yapay zekâ ile hazırlandı." and 3-4 hashtags.
+- Afterwards add the episode to "Done" in episodes.md, and commit sNNN.py, sNNN_audio.py, sNNN/script.json, sNNN/timeline.json, sNNN/vo/lines.json to the branch `kit`.
+
+## Traps
+- kit's W and H come from KIT_W/KIT_H, which must be set before importing kit (short.py's first line does it).
+- A crash inside render_short.py can hang; run it under `timeout 500`, and `python3 scan.py`-style test every frame if one fails.

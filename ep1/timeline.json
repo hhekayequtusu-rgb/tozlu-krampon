@@ -1,0 +1,394 @@
+{
+ "lines": {
+  "a1": {
+   "t0": 1.2,
+   "t1": 3.41,
+   "text": "Bir Dünya Kupası'nda tam on üç gol attı.",
+   "say": "Bir Dünya Kupası'nda tam on üç gol attı.",
+   "pauses": [
+    [
+     1.91,
+     2.03
+    ]
+   ]
+  },
+  "a2": {
+   "t0": 3.9,
+   "t1": 5.34,
+   "text": "Bu rekor hâlâ kırılamadı.",
+   "say": "Bu rekor hâlâ kırılamadı.",
+   "pauses": []
+  },
+  "a3": {
+   "t0": 6.0,
+   "t1": 8.81,
+   "text": "Üstelik ayağındaki kramponlar, onun bile değildi.",
+   "say": "Üstelik ayağındaki kramponlar, onun bile değildi.",
+   "pauses": []
+  },
+  "b1": {
+   "t0": 12.9,
+   "t1": 17.52,
+   "text": "1958 yazı. Fransa, Dünya Kupası için İsveç'e gidiyordu.",
+   "say": "Bin dokuz yüz elli sekiz yazı. Fransa, Dünya Kupası için İsveç'e gidiyordu.",
+   "pauses": [
+    [
+     1.77,
+     2.12
+    ]
+   ]
+  },
+  "b2": {
+   "t0": 18.0,
+   "t1": 21.79,
+   "text": "Kadroda yirmi dört yaşında bir forvet vardı: Just Fontaine.",
+   "say": "Kadroda, yirmi dört yaşında bir forvet vardı: Jüst Fonten.",
+   "pauses": [
+    [
+     0.62,
+     0.84
+    ],
+    [
+     2.85,
+     2.98
+    ]
+   ]
+  },
+  "b3": {
+   "t0": 22.2,
+   "t1": 25.45,
+   "text": "Dört buçuk yılda milli formayı yalnızca beş kez giymişti.",
+   "say": "Dört buçuk yılda milli formayı yalnızca beş kez giymişti.",
+   "pauses": []
+  },
+  "b4": {
+   "t0": 25.8,
+   "t1": 29.18,
+   "text": "Oynamayı beklemiyordu. Yanına tek çift krampon almıştı.",
+   "say": "Oynamayı beklemiyordu. Yanına tek çift krampon almıştı.",
+   "pauses": [
+    [
+     1.21,
+     1.44
+    ]
+   ]
+  },
+  "c1": {
+   "t0": 30.0,
+   "t1": 33.55,
+   "text": "Derken önündeki iki forvet sakatlandı. Forma ona kaldı.",
+   "say": "Derken önündeki iki forvet sakatlandı. Forma ona kaldı.",
+   "pauses": [
+    [
+     2.22,
+     2.5
+    ]
+   ]
+  },
+  "c2": {
+   "t0": 34.2,
+   "t1": 36.56,
+   "text": "Ama antrenmanda kramponları parçalandı.",
+   "say": "Ama antrenmanda kramponları parçalandı.",
+   "pauses": []
+  },
+  "c3": {
+   "t0": 37.2,
+   "t1": 39.48,
+   "text": "Sponsor yoktu. Yedek krampon yoktu.",
+   "say": "Sponsor yoktu. Yedek krampon yoktu.",
+   "pauses": []
+  },
+  "c4": {
+   "t0": 40.2,
+   "t1": 45.17,
+   "text": "Yardımına, takımın yedeklerinden Stéphane Bruey yetişti. Ayak numaraları aynıydı.",
+   "say": "Yardımına, takımın yedeklerinden Stefan Brüe yetişti. Ayak numaraları aynıydı.",
+   "pauses": [
+    [
+     3.24,
+     3.4
+    ]
+   ]
+  },
+  "c5": {
+   "t0": 45.6,
+   "t1": 48.33,
+   "text": "Bruey, kendi kramponlarını ona ödünç verdi.",
+   "say": "Brüe, kendi kramponlarını ona ödünç verdi.",
+   "pauses": []
+  },
+  "d1": {
+   "t0": 49.5,
+   "t1": 51.16,
+   "text": "İlk maç: Paraguay. Üç gol.",
+   "say": "İlk maç, Paraguay. Üç gol.",
+   "pauses": []
+  },
+  "d2": {
+   "t0": 51.9,
+   "t1": 53.94,
+   "text": "Üç gün sonra: Yugoslavya. İki gol.",
+   "say": "Üç gün sonra, Yugoslavya. İki gol.",
+   "pauses": []
+  },
+  "d3": {
+   "t0": 54.6,
+   "t1": 56.13,
+   "text": "Ardından İskoçya. Bir gol.",
+   "say": "Ardından İskoçya. Bir gol.",
+   "pauses": []
+  },
+  "d4": {
+   "t0": 56.7,
+   "t1": 59.1,
+   "text": "Çeyrek finalde Kuzey İrlanda. İki gol daha.",
+   "say": "Çeyrek finalde Kuzey İrlanda. İki gol daha.",
+   "pauses": []
+  },
+  "d5": {
+   "t0": 60.0,
+   "t1": 64.23,
+   "text": "Yarı finalde karşısında, turnuvada henüz gol yememiş Brezilya vardı.",
+   "say": "Yarı finalde karşısında, turnuvada henüz gol yememiş Brezilya vardı.",
+   "pauses": [
+    [
+     1.52,
+     1.66
+    ]
+   ]
+  },
+  "d6": {
+   "t0": 64.5,
+   "t1": 67.21,
+   "text": "Fontaine yine attı. Ama Fransa kaybetti.",
+   "say": "Fonten yine attı. Ama Fransa kaybetti.",
+   "pauses": [
+    [
+     0.84,
+     1.01
+    ],
+    [
+     1.2,
+     1.39
+    ],
+    [
+     2.4,
+     2.53
+    ]
+   ]
+  },
+  "d7": {
+   "t0": 67.8,
+   "t1": 68.99,
+   "text": "Beş maçta dokuz gol.",
+   "say": "Beş maçta dokuz gol.",
+   "pauses": []
+  },
+  "e1": {
+   "t0": 69.9,
+   "t1": 73.68,
+   "text": "Geriye tek maç kalmıştı: Batı Almanya ile üçüncülük maçı.",
+   "say": "Geriye tek maç kalmıştı: Batı Almanya ile üçüncülük maçı.",
+   "pauses": [
+    [
+     1.6,
+     1.81
+    ]
+   ]
+  },
+  "e2": {
+   "t0": 74.1,
+   "t1": 76.92,
+   "text": "Rekor, Macar Sándor Kocsis'e aitti: on bir gol.",
+   "say": "Rekor, Macar Şandor Koçiş'e aitti. On bir gol.",
+   "pauses": [
+    [
+     1.79,
+     1.91
+    ],
+    [
+     2.08,
+     2.2
+    ]
+   ]
+  },
+  "e3": {
+   "t0": 77.4,
+   "t1": 80.58,
+   "text": "Kırmak için üç gol gerekiyordu. Fontaine dört tane attı.",
+   "say": "Kırmak için üç gol gerekiyordu. Fonten, dört tane attı.",
+   "pauses": [
+    [
+     2.81,
+     2.94
+    ]
+   ]
+  },
+  "n": {
+   "t0": 81.3,
+   "t1": 86.1,
+   "text": "On. On bir. On iki. On üç!",
+   "say": "On! On bir! On iki! On üç!",
+   "pauses": [
+    [
+     0.29,
+     0.46
+    ],
+    [
+     0.92,
+     1.18
+    ],
+    [
+     1.66,
+     1.83
+    ]
+   ]
+  },
+  "f1": {
+   "t0": 88.2,
+   "t1": 90.4,
+   "text": "Takım arkadaşları onu omuzlarına aldı.",
+   "say": "Takım arkadaşları onu omuzlarına aldı.",
+   "pauses": []
+  },
+  "f2": {
+   "t0": 90.9,
+   "t1": 93.99,
+   "text": "O yıllarda gol kralına Altın Ayakkabı verilmiyordu.",
+   "say": "O yıllarda gol kralına Altın Ayakkabı verilmiyordu.",
+   "pauses": []
+  },
+  "f3": {
+   "t0": 94.5,
+   "t1": 98.28,
+   "text": "Fontaine'in ödülü, bir İsveç gazetesinden gelen havalı tüfekti.",
+   "say": "Fonten'in ödülü, bir İsveç gazetesinden gelen havalı tüfekti.",
+   "pauses": []
+  },
+  "g1": {
+   "t0": 99.3,
+   "t1": 102.92,
+   "text": "Daha yirmi dört yaşındaydı. En iyi yılları önünde gibiydi.",
+   "say": "Daha yirmi dört yaşındaydı. En iyi yılları önünde gibiydi.",
+   "pauses": [
+    [
+     1.69,
+     1.9
+    ]
+   ]
+  },
+  "g2": {
+   "t0": 103.5,
+   "t1": 107.01,
+   "text": "Ama 1960'ta, bir lig maçında bacağı kırıldı.",
+   "say": "Ama bin dokuz yüz altmışta, bir lig maçında bacağı kırıldı.",
+   "pauses": []
+  },
+  "g3": {
+   "t0": 107.7,
+   "t1": 109.72,
+   "text": "Geri döndü. Bir kez daha kırıldı.",
+   "say": "Geri döndü. Bir kez daha kırıldı.",
+   "pauses": [
+    [
+     0.66,
+     0.84
+    ]
+   ]
+  },
+  "g4": {
+   "t0": 110.4,
+   "t1": 113.44,
+   "text": "Yirmi sekiz yaşında futbolu bırakmak zorunda kaldı.",
+   "say": "Yirmi sekiz yaşında futbolu bırakmak zorunda kaldı.",
+   "pauses": []
+  },
+  "g5": {
+   "t0": 114.0,
+   "t1": 116.65,
+   "text": "Geride, yirmi bir milli maçta otuz gol kaldı.",
+   "say": "Geride, yirmi bir milli maçta otuz gol kaldı.",
+   "pauses": []
+  },
+  "h1": {
+   "t0": 117.6,
+   "t1": 121.37,
+   "text": "Yıllar geçti. Gerd Müller, 1970'te on golde kaldı.",
+   "say": "Yıllar geçti. Gerd Müller, bin dokuz yüz yetmişte on golde kaldı.",
+   "pauses": [
+    [
+     0.87,
+     1.03
+    ]
+   ]
+  },
+  "h2": {
+   "t0": 121.8,
+   "t1": 123.82,
+   "text": "Ronaldo, 2002'de sekiz attı.",
+   "say": "Ronaldo, iki bin ikide sekiz attı.",
+   "pauses": [
+    [
+     1.67,
+     1.78
+    ]
+   ]
+  },
+  "h3": {
+   "t0": 124.2,
+   "t1": 128.66,
+   "text": "2026 yazında Kylian Mbappé on gole ulaştı. Yine yetmedi.",
+   "say": "İki bin yirmi altı yazında, Kilyan Embape on gole ulaştı. Yine yetmedi.",
+   "pauses": [
+    [
+     3.41,
+     3.59
+    ]
+   ]
+  },
+  "i1": {
+   "t0": 129.9,
+   "t1": 134.23,
+   "text": "Just Fontaine, 2023'te seksen dokuz yaşında hayata veda etti.",
+   "say": "Jüst Fonten, iki bin yirmi üçte, seksen dokuz yaşında hayata veda etti.",
+   "pauses": [
+    [
+     2.06,
+     2.24
+    ],
+    [
+     4.1,
+     4.23
+    ]
+   ]
+  },
+  "i2": {
+   "t0": 135.0,
+   "t1": 137.87,
+   "text": "Ödünç aldığı kramponları sahibine geri vermişti.",
+   "say": "Ödünç aldığı kramponları sahibine geri vermişti.",
+   "pauses": []
+  },
+  "i3": {
+   "t0": 138.6,
+   "t1": 140.62,
+   "text": "Rekoru ise, hâlâ kimseye vermedi.",
+   "say": "Rekoru ise, hâlâ kimseye vermedi.",
+   "pauses": []
+  },
+  "j1": {
+   "t0": 142.8,
+   "t1": 146.4,
+   "text": "Burası Tozlu Krampon. Eski futbolcular, gerçek hikâyeler.",
+   "say": "Burası Tozlu Krampon. Eski futbolcular, gerçek hikâyeler.",
+   "pauses": [
+    [
+     1.26,
+     1.37
+    ]
+   ]
+  }
+ },
+ "end": 149.4
+}

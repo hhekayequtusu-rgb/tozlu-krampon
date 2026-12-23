@@ -1,0 +1,117 @@
+{
+ "a1": {
+  "dur": 2.21,
+  "pauses": [
+   [
+    1.91,
+    2.03
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "Bir dünya kupasında tam 13 gol attı."
+ },
+ "a2": {
+  "dur": 1.44,
+  "pauses": [],
+  "cer": 0.048,
+  "heard": "Bu rekor hala kırlamadı"
+ },
+ "a3": {
+  "dur": 2.81,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "Üstelik ayağındaki kramponlar onun bile değildi"
+ },
+ "c4": {
+  "dur": 4.97,
+  "pauses": [
+   [
+    3.24,
+    3.4
+   ]
+  ],
+  "cer": 0.03,
+  "heard": "Yardımına takımın yedeklerinden Stefan Bruy'e yetişti. Ayak numaraları aynıydı"
+ },
+ "c5": {
+  "dur": 2.73,
+  "pauses": [],
+  "cer": 0.057,
+  "heard": "Brué kendi kramponlarını ona ödünç verdi."
+ },
+ "d7": {
+  "dur": 1.19,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "5 maçta 9 gol"
+ },
+ "e2": {
+  "dur": 2.82,
+  "pauses": [
+   [
+    1.79,
+    1.91
+   ],
+   [
+    2.08,
+    2.2
+   ]
+  ],
+  "cer": 0.143,
+  "heard": "Rekor Macar Shandor koç işe aitti. 11"
+ },
+ "e3": {
+  "dur": 3.18,
+  "pauses": [
+   [
+    2.81,
+    2.94
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "Kırmak için üç gol gerekiyordu. Fonten 4 tane attı."
+ },
+ "n": {
+  "dur": 2.35,
+  "pauses": [
+   [
+    0.29,
+    0.46
+   ],
+   [
+    0.92,
+    1.18
+   ],
+   [
+    1.66,
+    1.83
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "10 11 12 13"
+ },
+ "i2": {
+  "dur": 2.87,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "ödünç aldığı kramponları sahibine geri vermişti"
+ },
+ "i3": {
+  "dur": 2.02,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "Rekoru ise hala kimseye vermedi."
+ },
+ "s1": {
+  "dur": 3.11,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "Turnuvadan önce Antrenman'da kramponları parçalandı."
+ },
+ "s2": {
+  "dur": 2.01,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "Hikayenin tamamı tozlu kramponda."
+ }
+}

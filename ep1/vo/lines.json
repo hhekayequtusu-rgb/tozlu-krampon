@@ -1,0 +1,353 @@
+{
+ "a1": {
+  "dur": 2.21,
+  "pauses": [
+   [
+    1.91,
+    2.03
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "Bir dünya kupasında tam 13 gol attı."
+ },
+ "a2": {
+  "dur": 1.44,
+  "pauses": [],
+  "cer": 0.048,
+  "heard": "Bu rekor hala kırlamadı"
+ },
+ "a3": {
+  "dur": 2.81,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "Üstelik ayağındaki kramponlar onun bile değildi"
+ },
+ "b1": {
+  "dur": 4.62,
+  "pauses": [
+   [
+    1.77,
+    2.12
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "1958 yazı. Fransa Dünya Kupası için İsveç'e gidiyordu."
+ },
+ "b2": {
+  "dur": 3.79,
+  "pauses": [
+   [
+    0.62,
+    0.84
+   ],
+   [
+    2.85,
+    2.98
+   ]
+  ],
+  "cer": 0.085,
+  "heard": "Kadro'da 24 yaşında bir forvet vardı, just fountain."
+ },
+ "b3": {
+  "dur": 3.25,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "4,5 yılda milli formayı yalnızca 5 kez giymişti"
+ },
+ "b4": {
+  "dur": 3.38,
+  "pauses": [
+   [
+    1.21,
+    1.44
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "Oynamayı beklemiyordu. Yanına tek çift krampon almıştı"
+ },
+ "c1": {
+  "dur": 3.55,
+  "pauses": [
+   [
+    2.22,
+    2.5
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "derken önündeki iki forvet sakatlandı. Forma ona kaldı."
+ },
+ "c2": {
+  "dur": 2.36,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "Ama Antrenman'da kramponları parçalandı"
+ },
+ "c3": {
+  "dur": 2.28,
+  "pauses": [],
+  "cer": 0.069,
+  "heard": "Sponsor yoktu, yedek krampon yok"
+ },
+ "c4": {
+  "dur": 4.97,
+  "pauses": [
+   [
+    3.24,
+    3.4
+   ]
+  ],
+  "cer": 0.03,
+  "heard": "Yardımına takımın yedeklerinden Stefan Bruy'e yetişti. Ayak numaraları aynıydı"
+ },
+ "c5": {
+  "dur": 2.73,
+  "pauses": [],
+  "cer": 0.057,
+  "heard": "Brué kendi kramponlarını ona ödünç verdi."
+ },
+ "d1": {
+  "dur": 1.66,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "İlk maç Paraguay 3 gol"
+ },
+ "d2": {
+  "dur": 2.04,
+  "pauses": [],
+  "cer": 0.038,
+  "heard": "3 gün sonra Yugoslavia 2 gol."
+ },
+ "d3": {
+  "dur": 1.53,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "Ardından İskoçya bir gol"
+ },
+ "d4": {
+  "dur": 2.4,
+  "pauses": [],
+  "cer": 0.029,
+  "heard": "Çeyrek finalde Kuzey Irlanda 2 gol daha"
+ },
+ "d5": {
+  "dur": 4.23,
+  "pauses": [
+   [
+    1.52,
+    1.66
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "Yarı finalde karşısında Turnuva'da henüz gol yememiş Brezilya vardı."
+ },
+ "d6": {
+  "dur": 2.71,
+  "pauses": [
+   [
+    0.84,
+    1.01
+   ],
+   [
+    1.2,
+    1.39
+   ],
+   [
+    2.4,
+    2.53
+   ]
+  ],
+  "cer": 0.032,
+  "heard": "Fontein yine attı ama Fransa kaybetti."
+ },
+ "d7": {
+  "dur": 1.19,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "5 maçta 9 gol"
+ },
+ "e1": {
+  "dur": 3.78,
+  "pauses": [
+   [
+    1.6,
+    1.81
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "Geriye tek maç kalmıştı. Batı Almanya ile üçüncülük maçı"
+ },
+ "e2": {
+  "dur": 2.82,
+  "pauses": [
+   [
+    1.79,
+    1.91
+   ],
+   [
+    2.08,
+    2.2
+   ]
+  ],
+  "cer": 0.143,
+  "heard": "Rekor Macar Shandor koç işe aitti. 11"
+ },
+ "e3": {
+  "dur": 3.18,
+  "pauses": [
+   [
+    2.81,
+    2.94
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "Kırmak için üç gol gerekiyordu. Fonten 4 tane attı."
+ },
+ "n": {
+  "dur": 2.35,
+  "pauses": [
+   [
+    0.29,
+    0.46
+   ],
+   [
+    0.92,
+    1.18
+   ],
+   [
+    1.66,
+    1.83
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "10 11 12 13"
+ },
+ "f1": {
+  "dur": 2.2,
+  "pauses": [],
+  "cer": 0.03,
+  "heard": "Takım arkadaşları onu omuzlarını aldı."
+ },
+ "f2": {
+  "dur": 3.09,
+  "pauses": [],
+  "cer": 0.091,
+  "heard": "O yıllarda gol kralına altın ayakkabı verilmiy"
+ },
+ "f3": {
+  "dur": 3.78,
+  "pauses": [],
+  "cer": 0.039,
+  "heard": "Fonten'in ödülü bir İsveç gazetesinden gelen havalı tüfek"
+ },
+ "g1": {
+  "dur": 3.62,
+  "pauses": [
+   [
+    1.69,
+    1.9
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "Daha 24 yaşındaydı. En iyi yılları önünde gibiydi."
+ },
+ "g2": {
+  "dur": 3.51,
+  "pauses": [],
+  "cer": 0.042,
+  "heard": "Ama 1960'da birlik maçında bacağı kırıldı."
+ },
+ "g3": {
+  "dur": 2.02,
+  "pauses": [
+   [
+    0.66,
+    0.84
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "Geri döndü, bir kez daha kırıldı"
+ },
+ "g4": {
+  "dur": 3.04,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "28 yaşında futbolu bırakmak zorunda kaldı."
+ },
+ "g5": {
+  "dur": 2.65,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "Geride 21 milli maçta 30 gol kaldı."
+ },
+ "h1": {
+  "dur": 3.77,
+  "pauses": [
+   [
+    0.87,
+    1.03
+   ]
+  ],
+  "cer": 0.038,
+  "heard": "Yıllar geçti. Gertmüller 1970'de on golde kaldı."
+ },
+ "h2": {
+  "dur": 2.02,
+  "pauses": [
+   [
+    1.67,
+    1.78
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "Ronaldo 2002'de 8 attı."
+ },
+ "h3": {
+  "dur": 4.46,
+  "pauses": [
+   [
+    3.41,
+    3.59
+   ]
+  ],
+  "cer": 0.035,
+  "heard": "2026 yazında Kilian Embapı 10 gole ulaştı. Yine yetmedi."
+ },
+ "i1": {
+  "dur": 4.33,
+  "pauses": [
+   [
+    2.06,
+    2.24
+   ],
+   [
+    4.1,
+    4.23
+   ]
+  ],
+  "cer": 0.07,
+  "heard": "Just Fontaine 2023'te 89 yaşında hayata veda etti."
+ },
+ "i2": {
+  "dur": 2.87,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "ödünç aldığı kramponları sahibine geri vermişti"
+ },
+ "i3": {
+  "dur": 2.02,
+  "pauses": [],
+  "cer": 0.0,
+  "heard": "Rekoru ise hala kimseye vermedi."
+ },
+ "j1": {
+  "dur": 3.6,
+  "pauses": [
+   [
+    1.26,
+    1.37
+   ]
+  ],
+  "cer": 0.0,
+  "heard": "Burası Tozlu Krampon, eski futbolcular, gerçek hikayeler."
+ }
+}
