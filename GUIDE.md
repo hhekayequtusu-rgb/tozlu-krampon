@@ -12,6 +12,10 @@ Look: the four inks in kit.py (green, cream, amber, leather brown), League Gothi
    The famous name or the question about him is spoken and shown in the first 2 seconds, and stands in the title.
 2. Research on the web. Every fact in the narration or on screen needs two good sources (FIFA, UEFA, federations, clubs, major news). Leave out anything disputed, private or defamatory. No invented quotes. Avoid suicide and graphic death.
 3. Write 9-14 short spoken lines: a hook in the first 2 seconds, a turn, a payoff line. Past tense, simple Turkish.
+   The last line, after the payoff, is a short question to the viewer (user's wish, 2026-12-24): spoken and shown, 2-3 seconds, at most about 10 words, in the spirit of "Sence en büyük forvet kimdi? Yorumlara yaz."
+   - It grows out of today's story and is different every day. Easy to answer in one or two words, with more than one good answer; no insults to a player, club or country, no politics.
+   - Give it its own picture (part of the 7-10 scenes), and end the video right after it, with no long outro: viewers leave during a slow ending.
+   - Repeat the question as the first line of the video description.
 4. `mkdir -p sNNN/vo`; write `sNNN/script.json` like `ep1s/script.json`: id, shown text, spoken text (or null). In the spoken text write numbers as words and foreign names as a Turk would read them (Just Fontaine -> Jüst Fonten). Keep the voice settings.
 5. `python3 tts.py sNNN` keeps the best of several takes. Re-record any line whose cer is over 0.1: `python3 tts.py sNNN id 8`.
 6. Copy `short.py` to `sNNN.py`, set EP to 'sNNN', give every line a gap in GAP, and DRAW NEW SCENES for this story, 7-10 of them, a visible change every 2-4 s. YouTube does not monetise videos that look made from one template, so new pictures, layouts and openings each time; reuse the drawing parts (boot, ball, shirt, net, lace, plate, tag, stamp, rays, Map, fig in film.py), not the scenes. Cue pictures to words with WD(line, word). Fill SFX with sfx().
