@@ -2,7 +2,7 @@
 | No | Date | Story | YouTube |
 |---|---|---|---|
 | 001 | 2026-12-24 | Just Fontaine, borrowed boots (long video) | kk5pjKz55hY |
-| 001 | 2026-12-24 | Just Fontaine, borrowed boots (Short) | planned for 20:00 |
+| 001 | 2026-12-24 | Just Fontaine, borrowed boots (Short) | hssDTurx8Vg (public 20:00) |
 
 # Next (in this order; check every fact first, the notes are only angles)
 1. Ronaldo Nazário: the knee that broke, and the 2002 World Cup
