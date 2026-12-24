@@ -4,7 +4,7 @@ Channel: true stories of old footballers. Turkish narration, always voiced. Vert
 Look: the four inks in kit.py (green, cream, amber, leather brown), League Gothic + Jost, paper texture. Never other colours or fonts.
 
 ## Set up
-`bash setup.sh` (about 850 MB of downloads, a few minutes). `python3 short.py 1,5,12` must then write stills.png.
+`bash setup.sh` (about 4 GB of downloads, several minutes). `python3 short.py 1,5,12` must then write stills.png.
 
 ## Steps
 1. Read `episodes.md`. Take the first name in "Next" that is not in "Done" (or a stronger one, if the numbers of earlier Shorts point to it).
@@ -17,8 +17,11 @@ Look: the four inks in kit.py (green, cream, amber, leather brown), League Gothi
    - It grows out of today's story and is different every day. Easy to answer in one or two words, with more than one good answer; no insults to a player, club or country, no politics.
    - Give it its own picture (part of the 7-10 scenes), and end the video right after it, with no long outro: viewers leave during a slow ending.
    - Repeat the question as the first line of the video description.
-4. `mkdir -p sNNN/vo`; write `sNNN/script.json` like `ep1s/script.json`: id, shown text, spoken text (or null). In the spoken text write numbers as words and foreign names as a Turk would read them (Just Fontaine -> Jüst Fonten). Keep the voice settings.
-5. `python3 tts.py sNNN` keeps the best of several takes. Re-record any line whose cer is over 0.1: `python3 tts.py sNNN id 8`.
+4. `mkdir -p sNNN/vo`; write `sNNN/script.json` like `ep1s/script.json`: id, shown text, spoken text (or null). In the spoken text write numbers as words and foreign names as a Turk would read them (Just Fontaine -> Jüst Fonten). Voice settings: `{"sid": 8, "speed": 1.0, "steps": 16}`, the channel's voice since 2026-12-25. Don't go back to sid 9 at 1.1: the user found it robotic (7 out of 10), and it rated near the bottom.
+   - Write for the ear, so that it doesn't sound read out by a machine: short everyday sentences of different lengths, "ama", "peki", "işte", a question here and there, commas where a person breathes. One thought in a line. No lists of numbers and dates.
+   - A line may have a 4th value, its own speed (0.94-1.06): slower for the sad or decisive line, faster in a rush. Use it on 2-4 lines, not on all.
+   - Speech is about 8% longer than before: shorten the text, not the speed.
+5. `python3 tts.py sNNN` keeps the best of 5 takes (clear, lively, natural). Also re-record lines whose `natural` is under 3.7, or reword them. Re-record any line whose cer is over 0.1: `python3 tts.py sNNN id 8`.
 6. Copy `short.py` to `sNNN.py`, set EP to 'sNNN', give every line a gap in GAP, and DRAW NEW SCENES for this story, 7-10 of them, a visible change every 2-4 s. YouTube does not monetise videos that look made from one template, so new pictures, layouts and openings each time; reuse the drawing parts (boot, ball, shirt, net, lace, plate, tag, stamp, rays, Map, fig in film.py), not the scenes. Cue pictures to words with WD(line, word). Fill SFX with sfx().
    - Never draw a real face, club crest, federation or sponsor logo, or use photos or match footage. Players are shown from behind or by shirt number.
    - Keep text between y 200 and y 1620 and x 60 and x 1020.

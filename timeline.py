@@ -4,7 +4,7 @@ B=.6; Q=.3
 GAP={'a1':1.2,'a2':.4,'a3':.45,'b1':4.0,'b2':.35,'b3':.35,'b4':.35,'c1':.55,'c2':.4,'c3':.6,'c4':.5,'c5':.3,'d1':.9,'d2':.55,'d3':.5,'d4':.5,'d5':.75,'d6':.2,'d7':.5,'e1':.8,'e2':.35,'e3':.35,'n':.5,'f1':2.0,'f2':.45,'f3':.35,'g1':.9,'g2':.5,'g3':.6,'g4':.6,'g5':.4,'h1':.9,'h2':.35,'h3':.35,'i1':1.1,'i2':.6,'i3':.6,'j1':1.9}
 def build(ep):
     S=json.load(open(f'{ep}/script.json')); L=json.load(open(f'{ep}/vo/lines.json')); t=0.; o={}
-    for id_,disp,say in S['lines']:
+    for id_,disp,say,*_ in S['lines']:
         a=t+GAP[id_]; k=-(-(a-1e-6)//Q); a=round(k*Q,3); d=L[id_]['dur']
         if id_=='n': d=4*2*B           # counted out one goal per two beats
         o[id_]={'t0':a,'t1':round(a+d,3),'text':disp,'say':say or disp,'pauses':L[id_]['pauses']}; t=a+d

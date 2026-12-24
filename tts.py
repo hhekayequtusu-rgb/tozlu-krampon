@@ -1,6 +1,8 @@
 """Voice every line: several takes, keep the one the recognizer understands best."""
 import json,sys,os,re,numpy as np,soundfile as sf,sherpa_onnx
 import vtest as v
+try: from mos import mos
+except Exception as e: mos=None; print('no naturalness rater, choosing takes by clarity and pitch only:',e)
 ONES=['','bir','iki','üç','dört','beş','altı','yedi','sekiz','dokuz']; TENS=['','on','yirmi','otuz','kırk','elli','altmış','yetmiş','seksen','doksan']
 def words(n):
     if n==0: return 'sıfır'
@@ -40,16 +42,17 @@ def synth(m,text,sid,steps,speed):
     g=sherpa_onnx.GenerationConfig(); g.sid=sid; g.num_steps=steps; g.speed=speed; g.extra={'lang':'tr'}
     a=m.generate(text,g); return np.array(a.samples,dtype=np.float32),a.sample_rate
 if __name__=='__main__':
-    ep=sys.argv[1]; only=sys.argv[2].split(',') if len(sys.argv)>2 else None; takes=int(sys.argv[3]) if len(sys.argv)>3 else 3
+    ep=sys.argv[1]; only=sys.argv[2].split(',') if len(sys.argv)>2 else None; takes=int(sys.argv[3]) if len(sys.argv)>3 else 5
     S=json.load(open(f'{ep}/script.json')); V=S['voice']; m=v.st(); os.makedirs(f'{ep}/vo',exist_ok=True)
     P=f'{ep}/vo/lines.json'; L=json.load(open(P)) if os.path.exists(P) else {}
-    for id_,disp,say in S['lines']:
+    for id_,disp,say,*sp in S['lines']:
         if only and id_ not in only: continue
         best=None
         for k in range(takes):
-            x,sr=synth(m,say or disp,V['sid'],V['steps'],V['speed']); x=trim(x,sr); t=v.asr(x,sr); c=cer(say or disp,t); f=v.f0(x,sr); rg=12*np.log2(f[2]/f[1]) if f[1] else 0
-            sc=c-.004*rg
-            if best is None or sc<best[0]: best=(sc,c,t,x,rg,k)
-        _,c,t,x,rg,k=best; sf.write(f'{ep}/vo/{id_}.wav',x,sr); L[id_]={'dur':round(len(x)/sr,3),'pauses':pauses(x,sr),'cer':round(float(c),3),'heard':t}
-        print(id_,f"{len(x)/sr:.2f}s take{k} cer {c:.2f} rng {rg:.1f}st",L[id_]['pauses'],'|',t,flush=True)
-    json.dump(L,open(P,'w'),ensure_ascii=False,indent=1); print('speech',round(sum(L[i]['dur'] for i,_,_ in S['lines']),1),'s')
+            x,sr=synth(m,say or disp,V['sid'],V['steps'],sp[0] if sp else V['speed']); x=trim(x,sr); t=v.asr(x,sr); c=cer(say or disp,t); f=v.f0(x,sr); rg=12*np.log2(f[2]/f[1]) if f[1] else 0
+            n=mos(x,sr) if mos else 0
+            sc=c-.004*rg-.3*n   # clear, lively, natural
+            if best is None or sc<best[0]: best=(sc,c,t,x,rg,k,n)
+        _,c,t,x,rg,k,n=best; sf.write(f'{ep}/vo/{id_}.wav',x,sr); L[id_]={'dur':round(len(x)/sr,3),'pauses':pauses(x,sr),'cer':round(float(c),3),'natural':round(float(n),2),'heard':t}
+        print(id_,f"{len(x)/sr:.2f}s take{k} cer {c:.2f} rng {rg:.1f}st natural {n:.2f}",L[id_]['pauses'],'|',t,flush=True)
+    json.dump(L,open(P,'w'),ensure_ascii=False,indent=1); print('speech',round(sum(L[i]['dur'] for i,*_ in S['lines']),1),'s')

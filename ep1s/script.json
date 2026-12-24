@@ -2,8 +2,8 @@
  "slug": "001-odunc-krampon",
  "title": "Ödünç Krampon",
  "voice": {
-  "sid": 9,
-  "speed": 1.1,
+  "sid": 8,
+  "speed": 1.0,
   "steps": 16
  },
  "lines": [
