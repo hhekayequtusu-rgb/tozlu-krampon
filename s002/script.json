@@ -1,0 +1,20 @@
+{
+ "slug": "002-ronaldo-6-dakika",
+ "title": "Ronaldo: 6 dakika",
+ "voice": {"sid": 8, "speed": 1.0, "steps": 16},
+ "lines": [
+  ["a1", "Ronaldo sahaya döndü. Altı dakika sonra, yere yığıldı.", null],
+  ["a2", "Roma, iki bin yılının nisanı. Sağ dizi, koşarken bir anda boşaldı.", null],
+  ["b1", "Oysa bu çocuk, oralara yoksulluktan gelmişti.", null, 0.98],
+  ["b2", "Rio'da büyüdü. Flamengo'ya gidemedi, çünkü otobüs parası yoktu.", null],
+  ["c1", "Peki ya şimdi? Kendisi anlatıyor: Bir doktor, belki yürüyemezsin bile demiş.", null, 0.96],
+  ["c2", "Koca bir sezon, tek maç oynayamadı. Ama pes etmedi.", null],
+  ["d1", "Derken, iki bin iki Dünya Kupası geldi. Herkes hâlâ bacağını soruyordu.", null],
+  ["d2", "O da saçını böyle kestirdi. İşte, konu değişti!", null, 1.03],
+  ["e1", "Finalde rakip Almanya'ydı.", null],
+  ["e2", "Ronaldo attı. Bir daha attı!", null, 1.04],
+  ["e3", "Brezilya dünya şampiyonu! Sekiz golle, gol kralı da oydu.", null],
+  ["f1", "Altı dakikada yıkılan adam, iki yıl sonra dünyanın zirvesindeydi.", null, 0.96],
+  ["q", "Sence en büyük geri dönüş kimindi? Yorumlara yaz.", null]
+ ]
+}

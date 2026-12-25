@@ -1,4 +1,5 @@
-import film as F, multiprocessing as mp, traceback
+import os,importlib; F=importlib.import_module(os.environ.get("SHORT","film"))
+import multiprocessing as mp, traceback
 def w(r):
     bad=[]
     for f in range(*r):

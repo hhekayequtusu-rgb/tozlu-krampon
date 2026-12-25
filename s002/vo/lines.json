@@ -1,0 +1,172 @@
+{
+ "a1": {
+  "dur": 3.5,
+  "pauses": [
+   [
+    1.35,
+    1.57
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.25,
+  "heard": "Ronaldo sahaya döndü. 6 dakika sonra yere yığıldı."
+ },
+ "a2": {
+  "dur": 4.36,
+  "pauses": [
+   [
+    1.78,
+    1.96
+   ]
+  ],
+  "cer": 0.019,
+  "natural": 4.18,
+  "heard": "Roma 2000 yılının nisanı, sadizi koşarken bir anda boşaldı."
+ },
+ "b1": {
+  "dur": 2.76,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.01,
+  "heard": "Oysa bu çocuk oralara yoksulluktan gelmişti."
+ },
+ "b2": {
+  "dur": 3.7,
+  "pauses": [
+   [
+    0.79,
+    1.15
+   ]
+  ],
+  "cer": 0.039,
+  "natural": 4.15,
+  "heard": "Rio'da büyüdü. Flamengo'ya gidemedi çünkü otobüs parası yok"
+ },
+ "c1": {
+  "dur": 5.3,
+  "pauses": [
+   [
+    0.9,
+    1.27
+   ],
+   [
+    2.28,
+    2.61
+   ],
+   [
+    3.26,
+    3.46
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.14,
+  "heard": "Peki ya şimdi? Kendisi anlatıyor. Bir doktor belki yürüyemezsin bile demiş."
+ },
+ "c2": {
+  "dur": 3.27,
+  "pauses": [
+   [
+    2.04,
+    2.29
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.36,
+  "heard": "Koca bir sezon tek maç oynayamadı ama pes etmedi."
+ },
+ "d1": {
+  "dur": 4.4,
+  "pauses": [
+   [
+    0.54,
+    0.69
+   ],
+   [
+    2.45,
+    2.65
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.28,
+  "heard": "derken 2002 dünya kupası geldi. Herkes hala bacağını soruyordu."
+ },
+ "d2": {
+  "dur": 3.0,
+  "pauses": [
+   [
+    1.56,
+    1.84
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.2,
+  "heard": "O da saçını böyle kestirdi. İşte konu değişti."
+ },
+ "e1": {
+  "dur": 1.53,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.19,
+  "heard": "Finalde rakip Almanya'ydı"
+ },
+ "e2": {
+  "dur": 1.86,
+  "pauses": [
+   [
+    0.67,
+    0.8
+   ],
+   [
+    0.94,
+    1.08
+   ],
+   [
+    1.52,
+    1.65
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 3.79,
+  "heard": "Ronaldo attı. Bir daha attı."
+ },
+ "e3": {
+  "dur": 4.19,
+  "pauses": [
+   [
+    1.66,
+    1.98
+   ],
+   [
+    2.83,
+    3.04
+   ]
+  ],
+  "cer": 0.022,
+  "natural": 4.29,
+  "heard": "Brezilya Dünya Şampiyonu 8 Gole, Gol Kralı da oydu."
+ },
+ "f1": {
+  "dur": 4.06,
+  "pauses": [
+   [
+    1.59,
+    1.8
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.18,
+  "heard": "6 dakikada yıkılan adam 2 yıl sonra dünyanın zirvesindeydi."
+ },
+ "q": {
+  "dur": 3.15,
+  "pauses": [
+   [
+    2.01,
+    2.17
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 3.91,
+  "heard": "Sence en büyük geri dönüş kimindi? Yorumlara yaz."
+ }
+}
