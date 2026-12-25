@@ -16,6 +16,12 @@ def rise(c,f,s,x,y,z,col,t,t0,align=0.,tr=0.,st=.022,d=.38):
 def fade(c,f,s,x,y,z,col,t,t0,align=0.,tr=0.,d=.25):
     p=ph(t,t0,t0+d)
     if p>0: text(c,f,s,x,y+(1-out3(p))*18,z,al(col,col[3]*p),align,tr)
+def abone(c,t,t0,y=1600,face=G0,ink=C1,hot=A1):
+    """small follow line for the question scene; y = baseline, keep it at 1620 or less"""
+    p=ph(t,t0,t0+.25)
+    if p<=0: return
+    a,b="Her gün 20:00’de yeni hikâye",'ABONE OL'; z=44; wa,wb=J6.w(a,z),J8.w(b,z,.03); w=wa+wb+96; x=W/2-w/2; dy=(1-out3(p))*18
+    rr(c,x,y-54+dy,w,78,39); fill(c,al(face,p)); text(c,J6,a,x+34,y+dy,z,al(ink,p)); text(c,J8,b,x+wa+62,y+dy,z,al(hot,p),0,.03)
 def burst(c,x,y,t,t0,r0=40,r1=150,n=9,col=C1,w=9,d=.28):
     p=ph(t,t0,t0+d)
     if 0<p<1:
