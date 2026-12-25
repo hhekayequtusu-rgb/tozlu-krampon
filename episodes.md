@@ -5,8 +5,10 @@
 | 001 | 2026-12-24 | Just Fontaine, borrowed boots (Short) | hssDTurx8Vg (public 20:00) |
 | 002 | 2026-12-25 | Ronaldo Nazário: back for 6 minutes, then the 2002 World Cup (Short) | gOM_pytY278 (public 20:00) |
 
+# Promised for tomorrow
+2026-12-26: Diego Maradona (not named in the Ronaldo Short, but told to the user)
+
 # Next (in this order; check every fact first, the notes are only angles)
-1. Ronaldo Nazário: the knee that broke, and the 2002 World Cup
 2. Diego Maradona: from Villa Fiorito to the world
 3. Zinedine Zidane: the last match
 4. Didier Drogba: the footballer who asked for peace
