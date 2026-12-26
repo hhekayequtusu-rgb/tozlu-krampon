@@ -1,0 +1,149 @@
+{
+ "a1": {
+  "dur": 3.12,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 3.95,
+  "heard": "Maradona'nın annesi sofra da hep aynı yalanı söylerdi"
+ },
+ "a2": {
+  "dur": 2.27,
+  "pauses": [
+   [
+    1.31,
+    1.53
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.01,
+  "heard": "Karnım ağrıyor derdi ve yemezdi."
+ },
+ "b1": {
+  "dur": 5.32,
+  "pauses": [
+   [
+    2.16,
+    2.31
+   ],
+   [
+    3.1,
+    3.22
+   ],
+   [
+    4.03,
+    4.34
+   ]
+  ],
+  "cer": 0.015,
+  "natural": 4.2,
+  "heard": "Buenos Aires'in yoksul bir mahallesi. Sekiz çocuk, küçücük bir ev. Evde su bile yok."
+ },
+ "b2": {
+  "dur": 2.27,
+  "pauses": [],
+  "cer": 0.029,
+  "natural": 4.18,
+  "heard": "Diego gerçeği ancak 13 yaşında anladı."
+ },
+ "b3": {
+  "dur": 3.15,
+  "pauses": [
+   [
+    1.94,
+    2.12
+   ]
+  ],
+  "cer": 0.047,
+  "natural": 4.21,
+  "heard": "Annesinin karnı hiç ağırmamıştı, yemek yetmiyordu"
+ },
+ "c1": {
+  "dur": 3.68,
+  "pauses": [
+   [
+    0.92,
+    1.03
+   ],
+   [
+    1.16,
+    1.28
+   ],
+   [
+    1.98,
+    2.12
+   ]
+  ],
+  "cer": 0.042,
+  "natural": 4.12,
+  "heard": "15 yaşında ilk büyük maçına çıktı. Shortu bile ona boldu."
+ },
+ "c2": {
+  "dur": 3.29,
+  "pauses": [
+   [
+    1.05,
+    1.2
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.09,
+  "heard": "Ama topu aldı ve rakibinin bacak arasından geçirdi."
+ },
+ "d1": {
+  "dur": 3.69,
+  "pauses": [
+   [
+    1.81,
+    2.01
+   ]
+  ],
+  "cer": 0.022,
+  "natural": 4.23,
+  "heard": "Peki ilk maaşıyla ne yaptı, annesini pizzacıya götürdü."
+ },
+ "d2": {
+  "dur": 4.16,
+  "pauses": [
+   [
+    1.68,
+    2.11
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.32,
+  "heard": "Bütün parayı orada harcadı ve bu kez annesi de sofradaydı."
+ },
+ "e1": {
+  "dur": 4.09,
+  "pauses": [
+   [
+    1.84,
+    2.03
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.3,
+  "heard": "Yıl 1986 Maradona dünya kupasını kaldırdı."
+ },
+ "f1": {
+  "dur": 2.23,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 3.92,
+  "heard": "Ama annesinin o yalanını hiç unutmadı."
+ },
+ "q": {
+  "dur": 2.75,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.08,
+  "heard": "Peki sen ilk paranla ne aldın? Yorumlara yaz."
+ },
+ "z": {
+  "dur": 1.67,
+  "pauses": [],
+  "cer": 0.045,
+  "natural": 4.21,
+  "heard": "yarın metin oktayı kaçırma"
+ }
+}

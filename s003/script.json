@@ -1,0 +1,20 @@
+{
+ "slug": "003-maradona-annesi",
+ "title": "Maradona: annesinin yalanı",
+ "voice": {"sid": 8, "speed": 1.0, "steps": 16},
+ "lines": [
+  ["a1", "Maradona'nın annesi, sofrada hep aynı yalanı söylerdi.", null],
+  ["a2", "Karnım ağrıyor, derdi. Ve yemezdi.", null, 0.96],
+  ["b1", "Buenos Aires'in yoksul bir mahallesi. Sekiz çocuk, küçücük bir ev. Evde su bile yok.", "Buenos Ayres'in yoksul bir mahallesi. Sekiz çocuk, küçücük bir ev. Evde su bile yok."],
+  ["b2", "Diego, gerçeği ancak on üç yaşında anladı.", "Diyego, gerçeği ancak on üç yaşında anladı."],
+  ["b3", "Annesinin karnı hiç ağrımamıştı. Yemek yetmiyordu.", null, 0.95],
+  ["c1", "On beş yaşında, ilk büyük maçına çıktı. Şortu bile ona boldu.", null],
+  ["c2", "Ama topu aldı, ve rakibinin bacak arasından geçirdi!", null, 1.04],
+  ["d1", "Peki, ilk maaşıyla ne yaptı? Annesini pizzacıya götürdü.", "Peki, ilk maaşıyla ne yaptı? Annesini pizacıya götürdü."],
+  ["d2", "Bütün parayı orada harcadı. Ve bu kez, annesi de sofradaydı.", null, 0.97],
+  ["e1", "Yıl bin dokuz yüz seksen altı. Maradona, Dünya Kupası'nı kaldırdı!", null, 1.03],
+  ["f1", "Ama annesinin o yalanını, hiç unutmadı.", null, 0.95],
+  ["q", "Peki sen, ilk paranla ne aldın? Yorumlara yaz.", null],
+  ["z", "Yarın Metin Oktay, kaçırma.", null]
+ ]
+}

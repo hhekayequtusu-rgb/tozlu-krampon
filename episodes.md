@@ -4,12 +4,12 @@
 | 001 | 2026-12-24 | Just Fontaine, borrowed boots (long video) | kk5pjKz55hY |
 | 001 | 2026-12-24 | Just Fontaine, borrowed boots (Short) | hssDTurx8Vg (public 20:00) |
 | 002 | 2026-12-25 | Ronaldo Nazário: back for 6 minutes, then the 2002 World Cup (Short) | gOM_pytY278 (public 20:00) |
+| 003 | 2026-12-26 | Diego Maradona: his mother's lie at the table, then the first pay and the pizzeria (Short) | 2mNY09euHRM (public 20:00) |
 
 # Promised for tomorrow
-2026-12-26: Diego Maradona (not named in the Ronaldo Short, but told to the user)
+2026-12-27: Metin Oktay (named in the Maradona Short). Sources found for the net-tearing goal of 10 June 1959 against Fenerbahçe: TRT Haber, Cumhuriyet; also TFF TamSaha no. 255 pp. 92-97 (did not open from here).
 
 # Next (in this order; check every fact first, the notes are only angles)
-2. Diego Maradona: from Villa Fiorito to the world
 3. Zinedine Zidane: the last match
 4. Didier Drogba: the footballer who asked for peace
 5. Roberto Baggio: the penalty of 1994
