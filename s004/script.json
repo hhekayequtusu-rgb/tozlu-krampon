@@ -1,0 +1,20 @@
+{
+ "slug": "004-metin-oktay-forma",
+ "title": "Metin Oktay: rakibin forması",
+ "voice": {"sid": 8, "speed": 1.0, "steps": 16},
+ "lines": [
+  ["a1", "Metin Oktay, veda maçında Fenerbahçe forması giydi.", null],
+  ["a2", "Hem de, yıllar önce ağlarını deldiği takımın formasını!", null, 1.03],
+  ["b1", "Babası, İzmir'de bir fabrika işçisiydi.", null],
+  ["b2", "On dokuz yaşında Galatasaray'a imza attı. Karşılığı mı? Bir otomobil.", null],
+  ["c1", "Bin dokuz yüz elli dokuz. Rakip, Fenerbahçe. Metin öyle bir vurdu ki, top ağları delip çıktı!", null, 1.04],
+  ["c2", "Hakem önce aut dedi. Sonra ağlara baktılar. Yırtılmıştı. Gol!", null],
+  ["e1", "On yıl sonra, veda maçında, rakip olarak yine onları istedi.", null],
+  ["e2", "Onların tek şartı vardı. On dakika, bizim formamızı giy.", null],
+  ["e3", "Metin'in cevabı: Şeref duyarım!", null, 0.95],
+  ["e4", "Can Bartu da, onun formasını giydi.", null],
+  ["f1", "Rakiptiler. Ama düşman değil.", null, 0.95],
+  ["q", "Sen olsan, rakibin formasını giyer miydin? Yorumlara yaz.", null],
+  ["z", "Yarın Zidane, kaçırma.", "Yarın Zidan, kaçırma."]
+ ]
+}

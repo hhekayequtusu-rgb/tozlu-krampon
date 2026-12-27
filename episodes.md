@@ -5,9 +5,10 @@
 | 001 | 2026-12-24 | Just Fontaine, borrowed boots (Short) | hssDTurx8Vg (public 20:00) |
 | 002 | 2026-12-25 | Ronaldo Nazário: back for 6 minutes, then the 2002 World Cup (Short) | gOM_pytY278 (public 20:00) |
 | 003 | 2026-12-26 | Diego Maradona: his mother's lie at the table, then the first pay and the pizzeria (Short) | 2mNY09euHRM (public 20:00) |
+| 004 | 2026-12-27 | Metin Oktay: tore Fenerbahçe's net in 1959, wore their shirt for ten minutes in his farewell match in 1969 (Short) | swKSoYcayc4 (public 20:00) |
 
 # Promised for tomorrow
-2026-12-27: Metin Oktay (named in the Maradona Short). Sources found for the net-tearing goal of 10 June 1959 against Fenerbahçe: TRT Haber, Cumhuriyet; also TFF TamSaha no. 255 pp. 92-97 (did not open from here).
+2026-12-28: Zinedine Zidane (named in the Metin Oktay Short). Two sources carry his childhood: beIN SPORTS ("Zidane: the start of a star") and encyclopedia.com: La Castellane estate in Marseille, father a night guard, one of five children, scouted by Cannes at 13-14, first top-flight goal at 18 and a red Clio from the club president. The angle "the last match" (2006) still needs its own sources.
 
 # Next (in this order; check every fact first, the notes are only angles)
 3. Zinedine Zidane: the last match
