@@ -13,6 +13,13 @@ Look: the four inks in kit.py (green, cream, amber, leather brown), League Gothi
    The famous name or the question about him is spoken and shown in the first 2 seconds, and stands in the title.
 2. Research on the web. Every fact in the narration or on screen needs two good sources (FIFA, UEFA, federations, clubs, major news). Leave out anything disputed, private or defamatory. No invented quotes. Avoid suicide and graphic death.
 3. Write 9-14 short spoken lines: a hook in the first 2 seconds, a turn, a payoff line. Past tense, simple Turkish.
+   From 2026-12-29 on, one line near the middle (about 40-60% of the running time) is a bold opinion that invites viewers to argue (user agreed, 2026-12-28; reason: 5,500 views, no comments from viewers and 3 subscribers). For example: "Bence Zidane, Messi'den büyüktü."
+   - Spoken and shown large on screen, one sentence, at most about 9 words, 2-3 seconds. Replace a weaker line with it: the Short must not get longer, and the story stays whole.
+   - It is clearly an opinion ("bence", "bizce"), about football and today's player: greatness, a decision, a comparison with another famous player. It must be one that a sensible fan could hold and another could reject. Never dress up a false fact as an opinion.
+   - No insult to a player, club, country or fans, nothing on politics, religion, war, private life or guilt, no accusation about living people. On Turkish clubs compare players, never clubs. If today's story is about something grave, keep the opinion on football only.
+   - The closing question picks the opinion up, so that answering is easy: "Zidane mi, Messi mi? Yorumlara yaz." This replaces a question on another subject. The description starts with the same question.
+   - Different every day in subject and wording.
+   - Note the opinion in the episode's row in episodes.md. After 7 Shorts (4 January 2027) compare comments and subscribers per 1,000 views with the 5 Shorts before, and tell the user honestly whether it helped.
    The last line, after the payoff, is a short question to the viewer (user's wish, 2026-12-24): spoken and shown, 2-3 seconds, at most about 10 words, in the spirit of "Sence en büyük forvet kimdi? Yorumlara yaz."
    - It grows out of today's story and is different every day. Easy to answer in one or two words, with more than one good answer; no insults to a player, club or country, no politics.
    - Give it its own picture (part of the 7-10 scenes), and end the video right after it, with no long outro: viewers leave during a slow ending.
