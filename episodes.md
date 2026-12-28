@@ -6,12 +6,13 @@
 | 002 | 2026-12-25 | Ronaldo Nazário: back for 6 minutes, then the 2002 World Cup (Short) | gOM_pytY278 (public 20:00) |
 | 003 | 2026-12-26 | Diego Maradona: his mother's lie at the table, then the first pay and the pizzeria (Short) | 2mNY09euHRM (public 20:00) |
 | 004 | 2026-12-27 | Metin Oktay: tore Fenerbahçe's net in 1959, wore their shirt for ten minutes in his farewell match in 1969 (Short) | swKSoYcayc4 (public 20:00) |
+| 005 | 2026-12-28 | Zinedine Zidane: his father slept on a building site near the later Stade de France in 1954; in 1998 he sat in the garden with Zidane's baby son and did not watch the final (Short) | zWoINWeNcHI (public 20:00) |
 
 # Promised for tomorrow
-2026-12-28: Zinedine Zidane (named in the Metin Oktay Short). Two sources carry his childhood: beIN SPORTS ("Zidane: the start of a star") and encyclopedia.com: La Castellane estate in Marseille, father a night guard, one of five children, scouted by Cannes at 13-14, first top-flight goal at 18 and a red Clio from the club president. The angle "the last match" (2006) still needs its own sources.
+2026-12-29: Didier Drogba (named in the Zidane Short). Sources seen so far: CNN 2017-11-11 ("Today, we beg you, please, on our knees", dressing room after the 3-1 win over Sudan, first World Cup place) and Goal ("We beg you on our knees"). Check the date (October 2005) and what really followed; keep to his plea and his life, take no side in the conflict, and don't say that he alone ended the war. If that angle gets too political, use his childhood instead (needs its own sources).
 
 # Next (in this order; check every fact first, the notes are only angles)
-3. Zinedine Zidane: the last match
+3. Zinedine Zidane: the last match (a second Zidane story, only later; the first one is Done)
 4. Didier Drogba: the footballer who asked for peace
 5. Roberto Baggio: the penalty of 1994
 6. Ronaldinho: the boy who lost his father and kept smiling

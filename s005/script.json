@@ -1,0 +1,20 @@
+{
+ "slug": "005-zidane-babasi",
+ "title": "Zidane: babası maçı izlemedi",
+ "voice": {"sid": 8, "speed": 1.0, "steps": 16},
+ "lines": [
+  ["a1", "Zidane Dünya Kupası'nı kazandı. Ama babası maçı izlemedi.", "Zidan Dünya Kupası'nı kazandı. Ama babası, maçı izlemedi."],
+  ["a2", "Neden mi? Kırk dört yıl geriye gidelim.", null, 1.03],
+  ["b1", "Paris, buz gibi bir kış. Eksi on derece.", null],
+  ["b2", "Babası Smail, on sekiz yaşında bir göçmen işçiydi. Oteller pahalıydı. O da inşaatta uyudu.", null],
+  ["b3", "Akşam yemeği mi? İki parça peynir, biraz ekmek, bir muz.", null],
+  ["c1", "Yıllar sonra, o inşaatın yakınına dev bir stat yapıldı. Stade de France!", "Yıllar sonra, o inşaatın yakınına dev bir stat yapıldı. Stad dö Frans!"],
+  ["d1", "Bin dokuz yüz doksan sekiz. Final, işte o statta. Rakip, Brezilya.", null],
+  ["d2", "Zidane'ın kafa vuruşu zayıftı. Ama o gece, iki golü de kafayla attı!", "Zidan'ın kafa vuruşu zayıftı. Ama o gece, iki golü de kafayla attı!", 1.04],
+  ["e1", "Peki babası? O, evinin bahçesindeydi. Kucağında, Zidane'ın iki aylık oğlu uyuyordu.", "Peki babası? O, evinin bahçesindeydi. Kucağında, Zidan'ın iki aylık oğlu uyuyordu.", 0.96],
+  ["e2", "Tam üç kez, bahçeye koşup gol haberi verdiler.", null, 1.03],
+  ["f1", "O ise bebeğe fısıldadı. Ah, senin baban, senin baban.", null, 0.94],
+  ["q", "Sen olsan maçı mı izlerdin, bebeğe mi bakardın? Yorumlara yaz.", null],
+  ["z", "Yarın Drogba, kaçırma.", null]
+ ]
+}
