@@ -13,6 +13,22 @@ Look: the four inks in kit.py (green, cream, amber, leather brown), League Gothi
    The famous name or the question about him is spoken and shown in the first 2 seconds, and stands in the title.
 2. Research on the web. Every fact in the narration or on screen needs two good sources (FIFA, UEFA, federations, clubs, major news). Leave out anything disputed, private or defamatory. No invented quotes. Avoid suicide and graphic death.
 3. Write 9-14 short spoken lines: a hook in the first 2 seconds, a turn, a payoff line. Past tense, simple Turkish.
+   The first 15 seconds decide everything (user asked to fix them, 2026-12-29; for every Short from 2026-12-30 on). What the numbers of the first Shorts show:
+   | Short | stayed past the first seconds (engaged_views / views) | still there at 15 s | where they left | views |
+   |---|---|---|---|---|
+   | Fontaine | 43% | 0.73 | slowly | 2,031 |
+   | Ronaldo | 53% | 0.37 | 5-8 s "Roma, iki bin yılının nisanı", 11-13 s jump to Rio | 1,169 |
+   | Maradona | 60% | 0.56 | 8-10 s "Buenos Aires'in yoksul bir mahallesi" | 1,070 |
+   So there are two leaks: the first 2 seconds, and the moment the story stops to introduce a place, a date or a childhood.
+   - Second 0: the very first frame is already the strongest picture of the story, in motion, large, with at most 4 words that contradict or shock ("ANNESİ YALAN SÖYLEDİ"). No empty background, no title card, no slow build-up, no lone name with a calm object.
+   - The voice starts within 0.1 s. The first line lasts at most 2.5 s, holds the famous name and one thing that cannot be true or that hurts. No soft lead-in ("Biliyor musun", "Bugün").
+   - Seconds 2.5-15: every line makes it worse, stranger or closer to the answer. NO scene-setting here: no city, year, neighbourhood, family background or "yıllar önce". If a place or date is needed, it is a small caption on a running scene. Background comes after 15 s, in one line, only if the story needs it.
+   - The question raised in the first line stays open until the last third. Around 8-10 s add a second pull ("Ama asıl darbe sonra geldi", worded fresh for each story, and true).
+   - The picture changes clearly every 1.5-2 s in the first 15 s.
+   - Total length 35-45 s. Cut the weakest line rather than speaking faster.
+   - Before rendering, write 3 different openings, put their first frames side by side as stills and take the strongest. Then read the first five lines alone: would a stranger who doesn't like football stay? If not, rewrite.
+   - The hook must be true and the story must pay it off. No clickbait that the video doesn't answer.
+   - Every day read these numbers for the Shorts that have them (Windsor get_data, account 254763: video, views, engaged_views, average_view_percentage; and elapsed_video_time_ratio, audience_watch_ratio with a filter on one video; they come about 2 days late). Keep a table in episodes.md. Aim: 65% past the first seconds, 0.75 at 15 s. When a line loses many viewers, note what kind of line it was and avoid it.
    From 2026-12-29 on, one line near the middle (about 40-60% of the running time) is a bold opinion that invites viewers to argue (user agreed, 2026-12-28; reason: 5,500 views, no comments from viewers and 3 subscribers). For example: "Bence Zidane, Messi'den büyüktü."
    - Spoken and shown large on screen, one sentence, at most about 9 words, 2-3 seconds. Replace a weaker line with it: the Short must not get longer, and the story stays whole.
    - It is clearly an opinion ("bence", "bizce"), about football and today's player: greatness, a decision, a comparison with another famous player. It must be one that a sensible fan could hold and another could reject. Never dress up a false fact as an opinion.
