@@ -43,6 +43,14 @@ Look: the four inks in kit.py (green, cream, amber, leather brown), League Gothi
    - First line of the video description: the same question with both names, "Yarın kimi anlatalım: Ronaldinho mu, Beckham mı, başka biri mi? Yorumlara yaz." The evening task posts that line as a comment.
    - Write both names with tomorrow's date in episodes.md under "Offered for tomorrow", replacing the old entry, in the same commit as "Done".
 
+   THE LOOP (user agreed, 2026-12-29, for every Short from 2026-12-30 on). A Short starts again by itself; the join must not be felt, so that people watch a second time.
+   - Write the first line and the payoff as a pair: the payoff brings back the words or the object of the first line with a new meaning, so that the opening reads differently the second time (first line "Annesi hep aynı yalanı söylerdi", payoff "O yalanı bir ömür unutmadı").
+   - The closing question stays the last thing spoken, as the user wants. While it is spoken the picture is already moving back to the opening: same background colour, the camera or an object returns to where second 0 begins, and the last frame matches the first frame closely (put both side by side and look).
+   - No fade to black, no logo, no held end card. The video ends within 0.2 s after the last word; the first word comes within 0.1 s of the start.
+   - Music without a final chord: the last bar leads into the first bar, same key and tempo, no reverb tail cut off. Join the end to the start once (last 3 s + first 3 s) and check picture and level at the join.
+   - Never cut the story off or hide the ending to force a second view.
+   - Retention so far shows that many leave when the closing question begins (Maradona: 0.37 before it, 0.10 at the end), so keep the question under 3.5 s. Watch average_view_percentage: the loop works if it rises.
+
    CHOOSING TODAY'S STORY from 2026-12-31 on. First read the viewers' comments under yesterday's Short and the replies under the channel's question there (Zapier read commentThreads, part snippet,replies; Windsor shows top-level comments only). Count each viewer once. Leave out the channel itself and the user's own second channel (UCYkpffDHGV7n6zZR0gYpaZA).
    - The most wanted footballer wins, if he fits the topic rule (famous, retired, no political or court story) and passes the fact check. This comes before the numbered lists, and before the Sunday list if it is a Sunday.
    - One vote is enough. With a tie take the one with the stronger story. The names that did not win go to "Viewer suggestions".
