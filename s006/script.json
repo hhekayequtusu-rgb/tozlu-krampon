@@ -1,0 +1,23 @@
+{
+ "slug": "006-drogba-diz-coktu",
+ "title": "Drogba: neden diz çöktü",
+ "voice": {"sid": 8, "speed": 1.0, "steps": 16},
+ "lines": [
+  ["a1", "Drogba diz çöktü. Ve bütün ülkesine yalvardı.", null],
+  ["a2", "Neden mi? Önce, beş yaşına dönelim.", null, 1.03],
+  ["b1", "Ailesi onu Fransa'ya, bir akrabasının yanına yolladı.", null],
+  ["b2", "Ama evini çok özledi. Üç yıl sonra geri döndü.", null, 0.96],
+  ["b3", "Derken, anne babası işsiz kaldı. Yine Fransa.", null],
+  ["c1", "İşte o çocuk, Chelsea'nin yıldızı oldu.", "İşte o çocuk, Çelsi'nin yıldızı oldu."],
+  ["c2", "Bence Drogba, Eto'o'dan daha büyüktü.", "Bence Drogba, Eto'dan daha büyüktü."],
+  ["d1", "Ama ülkesi Fildişi Sahili, savaşla ikiye bölünmüştü.", null],
+  ["d2", "İki bin beşte, ilk kez Dünya Kupası biletini aldılar!", null],
+  ["d3", "Soyunma odasında, Drogba mikrofonu aldı. Bütün takım diz çöktü.", null],
+  ["d4", "Size yalvarıyoruz. Affedin. Silahları bırakın.", null, 0.94],
+  ["e1", "Barış hemen gelmedi. Ama iki yıl sonra Drogba, millî maçı ülkenin öbür yarısına taşıttı.", "Barış hemen gelmedi. Ama iki yıl sonra Drogba, milli maçı ülkenin öbür yarısına taşıttı."],
+  ["e2", "Beş sıfır! Son gol mü? Tabii ki Drogba.", null, 1.04],
+  ["f1", "Ve iki tarafın askerleri, o gün aynı statta tezahürat yaptı.", null, 0.95],
+  ["q", "Drogba mı, Eto'o mu? Yorumlara yaz.", "Drogba mı, Eto mu? Yorumlara yaz."],
+  ["z", "Yarın Baggio, kaçırma.", "Yarın Baco, kaçırma."]
+ ]
+}

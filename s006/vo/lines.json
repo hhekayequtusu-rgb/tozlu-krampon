@@ -1,0 +1,193 @@
+{
+ "a1": {
+  "dur": 2.97,
+  "pauses": [
+   [
+    0.85,
+    0.97
+   ],
+   [
+    1.1,
+    1.44
+   ]
+  ],
+  "cer": 0.027,
+  "natural": 3.93,
+  "heard": "Drogba Dis çöktü ve bütün ülkesine yalvardı"
+ },
+ "a2": {
+  "dur": 2.15,
+  "pauses": [
+   [
+    0.56,
+    0.83
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.16,
+  "heard": "Neden mi? Önce 5 yaşına dönelim."
+ },
+ "b1": {
+  "dur": 3.01,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 3.88,
+  "heard": "ailesi onu Fransa'ya bir akrabasının yanına yolladı"
+ },
+ "b2": {
+  "dur": 3.15,
+  "pauses": [
+   [
+    1.35,
+    1.73
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.28,
+  "heard": "Ama evini çok özledi. 3 yıl sonra geri döndü."
+ },
+ "b3": {
+  "dur": 3.01,
+  "pauses": [
+   [
+    1.96,
+    2.22
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.27,
+  "heard": "derken anne babası işsiz kaldı. Yine Fransa."
+ },
+ "c1": {
+  "dur": 1.96,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.14,
+  "heard": "İşte o çocuk çelsinin yıldızı oldu"
+ },
+ "c2": {
+  "dur": 2.01,
+  "pauses": [],
+  "cer": 0.036,
+  "natural": 3.87,
+  "heard": "bence drogba etodan daha büyükt"
+ },
+ "d1": {
+  "dur": 3.47,
+  "pauses": [],
+  "cer": 0.023,
+  "natural": 3.91,
+  "heard": "Ama ülkesi Fildişi sahili, savaşla ikiye bölünmüşt"
+ },
+ "d2": {
+  "dur": 3.41,
+  "pauses": [
+   [
+    0.95,
+    1.11
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.22,
+  "heard": "2005'te ilk kez Dünya Kupası biletini aldılar."
+ },
+ "d3": {
+  "dur": 4.35,
+  "pauses": [
+   [
+    1.15,
+    1.33
+   ],
+   [
+    2.61,
+    2.96
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.08,
+  "heard": "Soyunma Odasında, Drogba Mikrofonu Aldı. Bütün Takım Diz Çöktü"
+ },
+ "d4": {
+  "dur": 3.55,
+  "pauses": [
+   [
+    1.33,
+    1.65
+   ],
+   [
+    2.17,
+    2.41
+   ]
+  ],
+  "cer": 0.026,
+  "natural": 4.15,
+  "heard": "Size yalvarıyoruz. Af edin. Silahları bırakın."
+ },
+ "e1": {
+  "dur": 5.47,
+  "pauses": [
+   [
+    1.29,
+    1.45
+   ],
+   [
+    5.08,
+    5.22
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 3.92,
+  "heard": "Barış hemen gelmedi ama iki yıl sonra Drogba milli maçı ülkenin öbür yarısına taşıttı."
+ },
+ "e2": {
+  "dur": 2.76,
+  "pauses": [
+   [
+    0.63,
+    0.93
+   ],
+   [
+    1.62,
+    1.83
+   ]
+  ],
+  "cer": 0.034,
+  "natural": 4.16,
+  "heard": "5-0 Son gol mü? Tabiki Drogba"
+ },
+ "f1": {
+  "dur": 3.87,
+  "pauses": [
+   [
+    1.51,
+    1.64
+   ],
+   [
+    3.53,
+    3.65
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.12,
+  "heard": "ve iki tarafın askerleri, o gün aynı statta tezahürat yaptı."
+ },
+ "q": {
+  "dur": 2.07,
+  "pauses": [
+   [
+    1.03,
+    1.15
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 3.84,
+  "heard": "Drogba mı et o mu? Yorumlara yaz"
+ },
+ "z": {
+  "dur": 1.28,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.13,
+  "heard": "yarın baco kaçırma"
+ }
+}

@@ -7,13 +7,13 @@
 | 003 | 2026-12-26 | Diego Maradona: his mother's lie at the table, then the first pay and the pizzeria (Short) | 2mNY09euHRM (public 20:00) |
 | 004 | 2026-12-27 | Metin Oktay: tore Fenerbahçe's net in 1959, wore their shirt for ten minutes in his farewell match in 1969 (Short) | swKSoYcayc4 (public 20:00) |
 | 005 | 2026-12-28 | Zinedine Zidane: his father slept on a building site near the later Stade de France in 1954; in 1998 he sat in the garden with Zidane's baby son and did not watch the final (Short) | zWoINWeNcHI (public 20:00) |
+| 006 | 2026-12-29 | Didier Drogba: sent to France at five; on his knees in the dressing room, 8 October 2005; the match in Bouaké, 3 June 2007, 5-0 (Short). Opinion: "Bence Drogba, Eto'o'dan daha büyüktü." Question: "Drogba mı, Eto'o mu?" Made before the first-15-seconds rules (background starts at 3.5 s). | ROzubI2jpW8 (public 20:00) |
 
 # Promised for tomorrow
-2026-12-29: Didier Drogba (named in the Zidane Short). Sources seen so far: CNN 2017-11-11 ("Today, we beg you, please, on our knees", dressing room after the 3-1 win over Sudan, first World Cup place) and Goal ("We beg you on our knees"). Check the date (October 2005) and what really followed; keep to his plea and his life, take no side in the conflict, and don't say that he alone ended the war. If that angle gets too political, use his childhood instead (needs its own sources).
+2026-12-30: Roberto Baggio (named in the Drogba Short). Sources seen so far for the missed penalty of the 1994 final and how it stayed with him: FourFourTwo "World Cup icons: Roberto Baggio, the miss that haunted a career", ESPN "Baggio's heartbreak - 1994", FIFA "Baggios Elfmeterpanne in Pasadena". Baresi and Massaro missed too, so don't say that he alone lost the final. Possible second thread: the knee injury of 1985, just before Fiorentina (needs two sources).
 
 # Next (in this order; check every fact first, the notes are only angles)
 3. Zinedine Zidane: the last match (a second Zidane story, only later; the first one is Done)
-4. Didier Drogba: the footballer who asked for peace
 5. Roberto Baggio: the penalty of 1994
 6. Ronaldinho: the boy who lost his father and kept smiling
 7. Pelé: the promise to his crying father, 1950
