@@ -58,6 +58,7 @@ Look: the four inks in kit.py (green, cream, amber, leather brown), League Gothi
    - One vote is enough. With a tie take the one with the stronger story. The names that did not win go to "Viewer suggestions".
    - If the winner can't be done, take the next one. If nobody voted, take the first of the two offered names. Tell the user each day who was chosen and by how many votes; never claim votes that did not come.
    - Reply to those who asked for the winner that his story comes today at 20:00, only after the upload has succeeded.
+   - In comments and replies write "akşam 8'de", never "20:00": YouTube turns 20:00 into a link to minute 20 of the video.
    - 30 December stays Roberto Baggio: he was named in the Drogba Short.
    - After a week compare subscribers gained per 1,000 views with the days before, and tell the user if it helps.
 4. `mkdir -p sNNN/vo`; write `sNNN/script.json` like `ep1s/script.json`: id, shown text, spoken text (or null). In the spoken text write numbers as words and foreign names as a Turk would read them (Just Fontaine -> Jüst Fonten). Voice settings: `{"sid": 8, "speed": 1.0, "steps": 16}`, the channel's voice since 2026-12-25. Don't go back to sid 9 at 1.1: the user found it robotic (7 out of 10), and it rated near the bottom.
