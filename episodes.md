@@ -12,6 +12,7 @@
 
 # Offered for tomorrow
 2026-12-31: RONALDINHO / PELÉ / ? (cards in the Baggio Short, first line of its description). First read the comments (GUIDE: CHOOSING TODAY'S STORY). Sources seen: Ronaldinho (father João died in the pool when he was eight): FC Barcelona, biography.com, encyclopedia.com. Pelé (promise to his crying father, 1950): FIFA "Pele's golden gaze", FIFA Museum, Lance.
+Votes seen at 21:55 on 30 December: Maradona 1 (a real viewer, first vote ever; answered). Count again before you start. If Maradona wins, tell a second story, not the mother's lie, the first pay or the pizzeria (003).
 
 # Numbers (read 2026-12-30)
 | Short | stayed past the first seconds | average % watched | still there at 15 s | views |

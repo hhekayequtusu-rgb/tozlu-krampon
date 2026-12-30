@@ -54,6 +54,7 @@ Look: the four inks in kit.py (green, cream, amber, leather brown), League Gothi
 
    CHOOSING TODAY'S STORY from 2026-12-31 on. First read the viewers' comments under yesterday's Short and the replies under the channel's question there (Zapier read commentThreads, part snippet,replies; Windsor shows top-level comments only). Count each viewer once. Leave out the channel itself and the user's own second channel (UCYkpffDHGV7n6zZR0gYpaZA).
    - The most wanted footballer wins, if he fits the topic rule (famous, retired, no political or court story) and passes the fact check. This comes before the numbered lists, and before the Sunday list if it is a Sunday.
+   - A vote for a player who is already in "Done" counts in full: tell a DIFFERENT true story about him, with a new hook, new scenes and no repeated facts. Keep out of drugs, court cases, war and politics.
    - One vote is enough. With a tie take the one with the stronger story. The names that did not win go to "Viewer suggestions".
    - If the winner can't be done, take the next one. If nobody voted, take the first of the two offered names. Tell the user each day who was chosen and by how many votes; never claim votes that did not come.
    - Reply to those who asked for the winner that his story comes today at 20:00, only after the upload has succeeded.
