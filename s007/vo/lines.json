@@ -1,0 +1,170 @@
+{
+ "a1": {
+  "dur": 2.34,
+  "pauses": [
+   [
+    0.43,
+    0.59
+   ]
+  ],
+  "cer": 0.061,
+  "natural": 4.27,
+  "heard": "Bajo 30 yıldır aynı penaltıya atıyor."
+ },
+ "a2": {
+  "dur": 2.15,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.21,
+  "heard": "Hem de rüyasında hala uykusu kaçıyor"
+ },
+ "a3": {
+  "dur": 2.14,
+  "pauses": [],
+  "cer": 0.033,
+  "natural": 4.18,
+  "heard": "O gün kaçırırsa Kupa Brezilya'nın da."
+ },
+ "a4": {
+  "dur": 3.03,
+  "pauses": [
+   [
+    1.02,
+    1.18
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.31,
+  "heard": "Oysa o güne kadar hiçbir penaltıyı üstten atmamıştı."
+ },
+ "a5": {
+  "dur": 4.05,
+  "pauses": [
+   [
+    1.19,
+    1.46
+   ]
+  ],
+  "cer": 0.038,
+  "natural": 4.06,
+  "heard": "Ama acı olan başka, Brezilya ile final onun çocukluk hayaliydi."
+ },
+ "b1": {
+  "dur": 5.06,
+  "pauses": [
+   [
+    1.82,
+    2.17
+   ],
+   [
+    3.91,
+    4.3
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.4,
+  "heard": "18'inde dizi parçalandı. Tam 220 tane dikiş. Ama döndü."
+ },
+ "b2": {
+  "dur": 2.75,
+  "pauses": [],
+  "cer": 0.025,
+  "natural": 3.98,
+  "heard": "bence Bacototti'den de Del Piero'dan da büyüktü."
+ },
+ "c1": {
+  "dur": 4.13,
+  "pauses": [
+   [
+    0.66,
+    0.81
+   ],
+   [
+    3.27,
+    3.41
+   ],
+   [
+    3.78,
+    3.89
+   ]
+  ],
+  "cer": 0.02,
+  "natural": 4.3,
+  "heard": "O kupada İtalyanın elenmesine 2 dakika kalmıştı. Bajo attı."
+ },
+ "c2": {
+  "dur": 2.01,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.16,
+  "heard": "Beş golle takımını finale taşıdı"
+ },
+ "d1": {
+  "dur": 2.97,
+  "pauses": [
+   [
+    0.96,
+    1.18
+   ],
+   [
+    1.56,
+    1.89
+   ],
+   [
+    2.62,
+    2.75
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 3.93,
+  "heard": "ve o an geldi vurdu top üstten gitti"
+ },
+ "d2": {
+  "dur": 3.07,
+  "pauses": [
+   [
+    1.26,
+    1.46
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.26,
+  "heard": "Kaçıran Teko değildi ama akıllarda hep o kaldı."
+ },
+ "q": {
+  "dur": 4.23,
+  "pauses": [
+   [
+    1.13,
+    1.29
+   ],
+   [
+    3.14,
+    3.28
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 3.92,
+  "heard": "Sonunu söylemeden, yarın hangi futbolcuyu anlatalım? Yorumlara yaz."
+ },
+ "z": {
+  "dur": 4.6,
+  "pauses": [
+   [
+    2.22,
+    2.42
+   ],
+   [
+    2.84,
+    3.25
+   ],
+   [
+    3.88,
+    4.2
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.33,
+  "heard": "Uykusu kaçınca gözlerini kapatıyor, vuruyor. Ve bu kez gol."
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "007-baggio-ayni-penalti",
+ "title": "Baggio: otuz yıldır aynı penaltı",
+ "voice": {
+  "sid": 8,
+  "speed": 1.0,
+  "steps": 16
+ },
+ "lines": [
+  [
+   "a1",
+   "Baggio, 30 yıldır aynı penaltıyı atıyor.",
+   "Baco, otuz yıldır aynı penaltıyı atıyor.",
+   1.04
+  ],
+  [
+   "a2",
+   "Hem de rüyasında. Hâlâ uykusu kaçıyor.",
+   null
+  ],
+  [
+   "a3",
+   "O gün kaçırırsa, kupa Brezilya'nındı.",
+   null,
+   1.03
+  ],
+  [
+   "a4",
+   "Oysa o güne kadar, hiçbir penaltıyı üstten atmamıştı.",
+   null,
+   1.02
+  ],
+  [
+   "a5",
+   "Ama acı olan başka: Brezilya'yla final, onun çocukluk hayaliydi.",
+   "Ama acı olan başka. Brezilya'yla final, onun çocukluk hayaliydi.",
+   0.97
+  ],
+  [
+   "b1",
+   "On sekizinde dizi parçalandı. Tam 220 tane dikiş! Ama döndü.",
+   "On sekizinde dizi parçalandı. Tam iki yüz yirmi tane dikiş! Ama döndü.",
+   1.05
+  ],
+  [
+   "b2",
+   "Bence Baggio, Totti'den de, Del Piero'dan da büyüktü.",
+   "Bence Baco, Totti'den de, Del Piyero'dan da büyüktü.",
+   0.98
+  ],
+  [
+   "c1",
+   "O kupada, İtalya'nın elenmesine iki dakika kalmıştı. Baggio attı!",
+   "O kupada, İtalya'nın elenmesine iki dakika kalmıştı. Baco attı!",
+   1.04
+  ],
+  [
+   "c2",
+   "Beş golle, takımını finale taşıdı.",
+   null
+  ],
+  [
+   "d1",
+   "Ve o an geldi. Vurdu. Top, üstten gitti.",
+   null,
+   0.96
+  ],
+  [
+   "d2",
+   "Kaçıran tek o değildi. Ama akıllarda, hep o kaldı.",
+   null
+  ],
+  [
+   "q",
+   "Sonunu söylemeden: yarın hangi futbolcuyu anlatalım? Yorumlara yaz.",
+   "Sonunu söylemeden, yarın hangi futbolcuyu anlatalım? Yorumlara yaz.",
+   1.05
+  ],
+  [
+   "z",
+   "Uykusu kaçınca, gözlerini kapatıyor. Vuruyor. Ve bu kez… gol!",
+   "Uykusu kaçınca, gözlerini kapatıyor. Vuruyor. Ve bu kez. Gol!",
+   0.98
+  ]
+ ]
+}

@@ -13,7 +13,10 @@ def st():
     return sherpa_onnx.OfflineTts(c)
 rec=sherpa_onnx.OfflineRecognizer.from_whisper(encoder=f'{T}/whisper/small-encoder.int8.onnx',decoder=f'{T}/whisper/small-decoder.int8.onnx',tokens=f'{T}/whisper/small-tokens.txt',language='tr',task='transcribe',num_threads=2)
 def asr(x,sr):
-    s=rec.create_stream(); s.accept_waveform(sr,x); rec.decode_stream(s); return s.result.text.strip()
+    s=rec.create_stream()
+    try: s.set_option('max_tokens_per_second','12')
+    except Exception: pass
+    s.accept_waveform(sr,x); rec.decode_stream(s); return s.result.text.strip()
 def f0(x,sr):
     # autocorrelation pitch on voiced frames
     import scipy.signal as ss

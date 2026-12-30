@@ -82,6 +82,8 @@ Look: the four inks in kit.py (green, cream, amber, leather brown), League Gothi
 - kit's W and H come from KIT_W/KIT_H, which must be set before importing kit (short.py's first line does it).
 - A crash inside render_short.py can hang; run it under `timeout 500`, and `python3 scan.py`-style test every frame if one fails.
 
+- For the loop copy the timing code at the top of s007.py (first word at 0, last word ends 0.06 s before END, END on the grid) and the `A.END=V.END+.7` line of s007_audio.py (no fade-out). Short words after a comma can be misplaced by WD(); use the pauses in lines.json for the payoff line.
+
 ## The user's standing wishes (2026-12-24)
 - Everything stays free. No paid plan, no card, no trial that turns into a payment. If a free service stops, publish nothing through a paid one: tell the user and look for another free way.
 - The user is tired of having to ask for ideas. When the numbers or the comments show something, close the daily message with ONE concrete suggestion and its reason, so that the user can agree or object. Nothing worth saying: no suggestion. Don't change the plan before the user agrees.
