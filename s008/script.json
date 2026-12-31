@@ -1,0 +1,20 @@
+{
+ "slug": "008-maradona-yasak-mac",
+ "title": "Maradona: yasak maç",
+ "voice": {"sid": 8, "speed": 1.0, "steps": 16},
+ "lines": [
+  ["a1","Maradona'ya bu maçı yasakladılar.",null,1.0],
+  ["a2","Ama çıktı. Hem de bir otoparkta ısınarak!",null,1.03],
+  ["a3","Dünyanın en pahalı futbolcusu, arabaların arasındaydı.",null,1.03],
+  ["a4","Kulüp korkuyordu: sakatlanırsa, sigorta ödemezdi.","Kulüp korkuyordu. Sakatlanırsa, sigorta ödemezdi.",1.02],
+  ["a5","Maradona dinlemedi. Sigortayı, kendi cebinden ödedi!",null,1.04],
+  ["b1","Peki, neden? Bir yaşındaki bir bebek için.",null,0.95],
+  ["b2","Ameliyatı Fransa'daydı. Ailesinin ise parası yoktu.",null],
+  ["o","Bence bu maç, kazandığı Dünya Kupası'ndan da büyüktü.",null,1.0],
+  ["c1","Küçücük sahaya, on bin kişi geldi. Her yer çamurdu.",null,1.03],
+  ["c2","Kendini hiç sakınmadı. Savunmayı tek tek geçti. Gol!",null,1.05],
+  ["d1","Ameliyatın parası toplandı. Peki, ya bebek?",null,0.98],
+  ["q","Önce sen söyle: yarın kimi anlatalım? Yorumlara yaz, abone ol. En çok istenen, yarın burada.","Önce sen söyle, yarın kimi anlatalım? Yorumlara yaz, abone ol. En çok istenen, yarın burada.",1.13],
+  ["z","On yedi yıl sonra o bebek, karşısına çıkıp teşekkür etti. Yasak maç için.",null,0.98]
+ ]
+}

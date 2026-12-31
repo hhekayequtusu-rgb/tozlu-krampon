@@ -1,0 +1,142 @@
+{
+ "a1": {
+  "dur": 1.88,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 3.89,
+  "heard": "Maradona'ya bu maçıya sakladılar."
+ },
+ "a2": {
+  "dur": 2.59,
+  "pauses": [
+   [
+    0.62,
+    0.96
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.14,
+  "heard": "Ama çıktı. Hemde bir otoparkta ısınarak."
+ },
+ "a3": {
+  "dur": 3.21,
+  "pauses": [
+   [
+    1.15,
+    1.26
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 3.99,
+  "heard": "Dünyanın en pahalı futbolcusu arabaların arasındaydı."
+ },
+ "a4": {
+  "dur": 3.12,
+  "pauses": [
+   [
+    0.93,
+    1.11
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.08,
+  "heard": "kulüp korkuyordu. Sakatlanırsa sigorta ödemezdi."
+ },
+ "a5": {
+  "dur": 3.05,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.11,
+  "heard": "Maradona dinlemedi, sigortayı kendi cebinden ödedi."
+ },
+ "b1": {
+  "dur": 2.5,
+  "pauses": [
+   [
+    0.43,
+    0.55
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.24,
+  "heard": "Peki neden bir yaşındaki bir bebek için?"
+ },
+ "b2": {
+  "dur": 3.18,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.26,
+  "heard": "Ameliyatı Fransa'daydı ailesinin ise parası yoktu."
+ },
+ "o": {
+  "dur": 2.91,
+  "pauses": [
+   [
+    2.58,
+    2.7
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.13,
+  "heard": "Bence bu maç kazandığı dünya kupasından da büyüktü."
+ },
+ "c1": {
+  "dur": 2.89,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.14,
+  "heard": "Küçücük sahaya 10 bin kişi geldi, her yer çamurdu."
+ },
+ "c2": {
+  "dur": 3.23,
+  "pauses": [
+   [
+    2.58,
+    2.84
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.28,
+  "heard": "Kendini hiç sakınmadı. Savunmayı tek tek geçti. Gol."
+ },
+ "d1": {
+  "dur": 2.73,
+  "pauses": [
+   [
+    1.48,
+    1.72
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.29,
+  "heard": "ameliyatın parası toplandı. peki ya bebek."
+ },
+ "q": {
+  "dur": 5.42,
+  "pauses": [
+   [
+    3.46,
+    3.77
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.11,
+  "heard": "Önce sen söyle yarın kimi anlatalım, yorumlara yaz abone ol. En çok istenen yarın burada."
+ },
+ "z": {
+  "dur": 4.41,
+  "pauses": [
+   [
+    3.02,
+    3.14
+   ],
+   [
+    3.26,
+    3.4
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.16,
+  "heard": "17 yıl sonra o bebek karşısına çıkıp teşekkür etti. Yasak maç için."
+ }
+}
