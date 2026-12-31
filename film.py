@@ -22,6 +22,15 @@ def abone(c,t,t0,y=1600,face=G0,ink=C1,hot=A1):
     if p<=0: return
     a,b="Her gün 20:00’de yeni hikâye",'ABONE OL'; z=44; wa,wb=J6.w(a,z),J8.w(b,z,.03); w=wa+wb+96; x=W/2-w/2; dy=(1-out3(p))*18
     rr(c,x,y-54+dy,w,78,39); fill(c,al(face,p)); text(c,J6,a,x+34,y+dy,z,al(ink,p)); text(c,J8,b,x+wa+62,y+dy,z,al(hot,p),0,.03)
+def secim(c,t,t0,press=None,y=1480,ink=C1,btn=A1,on=G0,top='En çok istenen futbolcu yarın burada',hit='ABONE OL'):
+    """the reason to follow, for the question scene: one line and a big button that is pressed at time `press` (the word "abone"). Takes y-110 .. y+150."""
+    p=ph(t,t0,t0+.25)
+    if p<=0: return
+    dy=(1-out3(p))*24; text(c,J8,top,W/2,y-44+dy,50,al(ink,p),.5)
+    k=1; 
+    if press: k=1-.09*max(0,1-abs(t-press-.1)/.12)
+    z=92; w=(J8.w(hit,z,.03)+130)*k; h=150*k; cy=y+72+dy
+    rr(c,W/2-w/2,cy-h/2+10,w,h,h/2); fill(c,al(G0 if on!=G0 else L0,p*.8)); rr(c,W/2-w/2,cy-h/2,w,h,h/2); fill(c,al(btn,p)); text(c,J8,hit,W/2,cy+z*k*.35,z*k,al(on,p),.5,.03)
 def burst(c,x,y,t,t0,r0=40,r1=150,n=9,col=C1,w=9,d=.28):
     p=ph(t,t0,t0+d)
     if 0<p<1:
