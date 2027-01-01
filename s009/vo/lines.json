@@ -1,0 +1,141 @@
+{
+ "a1": {
+  "dur": 2.25,
+  "pauses": [],
+  "cer": 0.026,
+  "natural": 3.87,
+  "heard": "Ronaldinho'ya babasından bir fotoğraf kaldı."
+ },
+ "a2": {
+  "dur": 2.6,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.04,
+  "heard": "Babası evin havuzunda kalp krizi geçirdi."
+ },
+ "a3": {
+  "dur": 2.47,
+  "pauses": [],
+  "cer": 0.029,
+  "natural": 3.95,
+  "heard": "Ohavuzlu Evibi Futbol kulübü vermişti."
+ },
+ "a4": {
+  "dur": 3.29,
+  "pauses": [
+   [
+    1.98,
+    2.26
+   ]
+  ],
+  "cer": 0.023,
+  "natural": 4.19,
+  "heard": "Ronaldinho top oynayıp eve döndü, annesi ağlıyordu."
+ },
+ "a5": {
+  "dur": 3.21,
+  "pauses": [
+   [
+    1.16,
+    1.54
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.26,
+  "heard": "daha sekiz yaşındaydı ama gülmeyi hiç bırakmadı."
+ },
+ "b": {
+  "dur": 1.68,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.07,
+  "heard": "Sebebi belki de o fotoğrafta."
+ },
+ "o": {
+  "dur": 2.43,
+  "pauses": [
+   [
+    1.95,
+    2.06
+   ]
+  ],
+  "cer": 0.026,
+  "natural": 4.22,
+  "heard": "Bence Ronaldinho, Messi'den daha yetenekliydi."
+ },
+ "k": {
+  "dur": 2.18,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.04,
+  "heard": "Katılıyorsan abone ol, katılmıyorsan yaz."
+ },
+ "c1": {
+  "dur": 2.64,
+  "pauses": [
+   [
+    2.31,
+    2.43
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.23,
+  "heard": "13 yaşında tek maçta tam 23 gol attı."
+ },
+ "c2": {
+  "dur": 4.09,
+  "pauses": [
+   [
+    1.44,
+    1.55
+   ],
+   [
+    1.69,
+    1.84
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.04,
+  "heard": "Real Madrid'e iki gol attı, rakip taraftar onu ayakta alkışladı."
+ },
+ "c3": {
+  "dur": 4.4,
+  "pauses": [
+   [
+    1.19,
+    1.43
+   ]
+  ],
+  "cer": 0.034,
+  "natural": 4.13,
+  "heard": "11 yıl ara verdi ve geçen kasımda 46 yaşında yine sadaydı."
+ },
+ "q": {
+  "dur": 3.54,
+  "pauses": [
+   [
+    2.47,
+    2.58
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 3.75,
+  "heard": "Sonunu söylemeden önce yarın kimi anlatalım yorumlara yaz."
+ },
+ "z": {
+  "dur": 3.37,
+  "pauses": [
+   [
+    0.89,
+    1.01
+   ],
+   [
+    2.29,
+    2.69
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.29,
+  "heard": "O fotoğrafta babasıyla top oynuyor ve gülüyor."
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "009-ronaldinho-fotograf",
+ "title": "Ronaldinho: babasından kalan fotoğraf",
+ "voice": {"sid": 8, "speed": 1.0, "steps": 16},
+ "lines": [
+  ["a1","Ronaldinho'ya babasından bir fotoğraf kaldı.","Ronaldinyo'ya babasından bir fotoğraf kaldı.",1.03],
+  ["a2","Babası, evin havuzunda kalp krizi geçirdi.",null,0.99],
+  ["a3","O havuzlu evi, bir futbol kulübü vermişti!",null,1.03],
+  ["a4","Ronaldinho, top oynayıp eve döndü. Annesi ağlıyordu.","Ronaldinyo, top oynayıp eve döndü. Annesi ağlıyordu.",1.0],
+  ["a5","Daha sekiz yaşındaydı. Ama gülmeyi, hiç bırakmadı.",null,0.98],
+  ["b","Sebebi, belki de o fotoğrafta.",null,0.98],
+  ["o","Bence Ronaldinho, Messi'den daha yetenekliydi!","Bence Ronaldinyo, Messi'den daha yetenekliydi!",1.0],
+  ["k","Katılıyorsan abone ol, katılmıyorsan yaz!",null,1.05],
+  ["c1","On üç yaşında, tek maçta tam yirmi üç gol attı.",null,1.04],
+  ["c2","Real Madrid'e iki gol attı. Rakip taraftar, onu ayakta alkışladı!","Real Madrid'e, iki gol attı. Rakip taraftar, onu ayakta alkışladı!",1.05],
+  ["c3","On bir yıl ara verdi. Ve geçen kasımda, kırk altı yaşında, yine sahadaydı!",null,1.04],
+  ["q","Sonunu söylemeden önce: yarın kimi anlatalım? Yorumlara yaz.","Sonunu söylemeden önce, yarın kimi anlatalım? Yorumlara yaz.",1.08],
+  ["z","O fotoğrafta, babasıyla top oynuyor. Ve gülüyor.",null,0.95]
+ ]
+}
