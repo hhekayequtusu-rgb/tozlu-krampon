@@ -31,6 +31,14 @@ def secim(c,t,t0,press=None,y=1480,ink=C1,btn=A1,on=G0,top='En çok istenen futb
     if press: k=1-.09*max(0,1-abs(t-press-.1)/.12)
     z=92; w=(J8.w(hit,z,.03)+130)*k; h=150*k; cy=y+72+dy
     rr(c,W/2-w/2,cy-h/2+10,w,h,h/2); fill(c,al(G0 if on!=G0 else L0,p*.8)); rr(c,W/2-w/2,cy-h/2,w,h,h/2); fill(c,al(btn,p)); text(c,J8,hit,W/2,cy+z*k*.35,z*k,al(on,p),.5,.03)
+def abone_orta(c,t,t0,press,t1,y=1330,top='Katılıyorsan'):
+    """subscribe button in the MIDDLE of the story, over the running scene: slides up at t0, is pressed at `press` (the word "abone"), slides away by t1. Takes y .. y+290."""
+    p=out3(ph(t,t0,t0+.28))*(1-ph(t,t1-.22,t1)**2)
+    if p<=0: return
+    dy=(1-p)*120; w=780; x=W/2-w/2; yy=y+dy
+    rr(c,x,yy+12,w,278,56); fill(c,al(K,.35*p)); rr(c,x,yy,w,278,56); fill(c,al(G0,p)); text(c,J6,top,W/2,yy+78,56,al(C1,p),.5)
+    k=1-.1*max(0,1-abs(t-press-.1)/.14); z=90*k; bw=620*k; bh=138*k; cy=yy+182
+    rr(c,W/2-bw/2,cy-bh/2,bw,bh,bh/2); fill(c,al(A1 if t<press+.1 else L0,p)); text(c,J8,'ABONE OL',W/2,cy+z*.35,z,al(G0 if t<press+.1 else C1,p),.5,.03)
 def burst(c,x,y,t,t0,r0=40,r1=150,n=9,col=C1,w=9,d=.28):
     p=ph(t,t0,t0+d)
     if 0<p<1:
