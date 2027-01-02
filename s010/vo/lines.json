@@ -1,0 +1,155 @@
+{
+ "a1": {
+  "dur": 2.03,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.25,
+  "heard": "Pele için rapor yazıldı, oynamasın."
+ },
+ "a2": {
+  "dur": 2.21,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.17,
+  "heard": "Hem de kendi takımının psikoloğu yazdı."
+ },
+ "a3": {
+  "dur": 2.47,
+  "pauses": [
+   [
+    0.99,
+    1.11
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 3.91,
+  "heard": "Ona göre Pele çocuktu, savaşacak ruhu yoktu."
+ },
+ "a4": {
+  "dur": 3.14,
+  "pauses": [
+   [
+    1.09,
+    1.22
+   ],
+   [
+    1.36,
+    1.64
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.18,
+  "heard": "Üstelik dizi sakattı. İlk iki maçta oynayamadı."
+ },
+ "a5": {
+  "dur": 2.88,
+  "pauses": [
+   [
+    2.01,
+    2.26
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.28,
+  "heard": "Ama raporda yazmayan bir şey vardı. Bir söz."
+ },
+ "b": {
+  "dur": 4.12,
+  "pauses": [
+   [
+    1.1,
+    1.51
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.21,
+  "heard": "9 yaşındaydı. Brezilya kupayı kaybetmiş babası ağlıyordu."
+ },
+ "b2": {
+  "dur": 3.36,
+  "pauses": [
+   [
+    1.16,
+    1.49
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.19,
+  "heard": "\"Ağlama baba\" dedi. \"O kupayı sana ben kazanacağım.\""
+ },
+ "k": {
+  "dur": 4.08,
+  "pauses": [
+   [
+    1.18,
+    1.39
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.09,
+  "heard": "Pele mi Maradona mı? Pele diyorsan abone ol Maradona diyorsan yaz."
+ },
+ "c1": {
+  "dur": 2.49,
+  "pauses": [],
+  "cer": 0.0,
+  "natural": 4.14,
+  "heard": "Hoca raporu dinlemedi, çocuğu sahaya sürdü."
+ },
+ "c2": {
+  "dur": 2.84,
+  "pauses": [
+   [
+    1.13,
+    1.5
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.15,
+  "heard": "Yarı finalde 3 gol, finalde 2 gol daha."
+ },
+ "c3": {
+  "dur": 3.89,
+  "pauses": [
+   [
+    1.21,
+    1.55
+   ],
+   [
+    2.36,
+    2.55
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.15,
+  "heard": "Dünya şampiyonuydu. Ama ağlıyordu. Babama söylemem lazım."
+ },
+ "q": {
+  "dur": 3.54,
+  "pauses": [
+   [
+    2.46,
+    2.58
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 3.71,
+  "heard": "Sonunu söylemeden önce yarın kimi anlatalım. Yorumlara yaz."
+ },
+ "z": {
+  "dur": 4.32,
+  "pauses": [
+   [
+    1.91,
+    2.31
+   ],
+   [
+    2.62,
+    2.77
+   ]
+  ],
+  "cer": 0.0,
+  "natural": 4.32,
+  "heard": "Rapor haklıydı o bir çocuktu. Ama sözünü tutan bir çocuk."
+ }
+}

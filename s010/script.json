@@ -1,0 +1,20 @@
+{
+ "slug": "010-pele-rapor",
+ "title": "Pelé: 'oynamasın' raporu ve babasına verdiği söz",
+ "voice": {"sid": 8, "speed": 1.0, "steps": 16},
+ "lines": [
+  ["a1","Pelé için rapor yazıldı: oynamasın!","Pele için rapor yazıldı, oynamasın!",0.97],
+  ["a2","Hem de kendi takımının psikoloğu yazdı!",null,1.03],
+  ["a3","Ona göre Pelé çocuktu, savaşacak ruhu yoktu.","Ona göre Pele çocuktu, savaşacak ruhu yoktu.",1.02],
+  ["a4","Üstelik dizi sakattı. İlk iki maçta oynayamadı.",null,1.03],
+  ["a5","Ama raporda yazmayan bir şey vardı: bir söz.","Ama raporda yazmayan bir şey vardı. Bir söz.",0.98],
+  ["b","Dokuz yaşındaydı. Brezilya kupayı kaybetmiş, babası ağlıyordu.",null,0.98],
+  ["b2","Ağlama baba, dedi. O kupayı sana ben kazanacağım!",null,0.99],
+  ["k","Pelé mi, Maradona mı? Pelé diyorsan abone ol, Maradona diyorsan yaz!","Pele mi, Maradona mı? Pele diyorsan abone ol, Maradona diyorsan yaz!",1.06],
+  ["c1","Hoca raporu dinlemedi, çocuğu sahaya sürdü.",null,1.03],
+  ["c2","Yarı finalde üç gol! Finalde, iki gol daha!",null,1.05],
+  ["c3","Dünya şampiyonuydu. Ama ağlıyordu: Babama söylemem lazım!","Dünya şampiyonuydu. Ama ağlıyordu. Babama söylemem lazım!",1.0],
+  ["q","Sonunu söylemeden önce: yarın kimi anlatalım? Yorumlara yaz.","Sonunu söylemeden önce, yarın kimi anlatalım? Yorumlara yaz.",1.08],
+  ["z","Rapor haklıydı, o bir çocuktu. Ama sözünü tutan bir çocuk.","Rapor haklıydı, o bir çocuktu. Ama, sözünü tutan bir çocuk.",0.95]
+ ]
+}
